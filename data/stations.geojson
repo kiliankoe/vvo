@@ -507,9 +507,12 @@
         "lines": {
           "PlusBus": [
             "260"
+          ],
+          "Regionalbus": [
+            "260"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -533,9 +536,12 @@
         "lines": {
           "PlusBus": [
             "260"
+          ],
+          "Regionalbus": [
+            "260"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -1532,13 +1538,14 @@
             "251",
             "252",
             "253",
-            "254"
+            "254",
+            "260"
           ],
           "PlusBus": [
             "260"
           ]
         },
-        "total_lines": 8
+        "total_lines": 9
       }
     },
     {
@@ -1567,7 +1574,8 @@
             "251",
             "252",
             "253",
-            "254"
+            "254",
+            "260"
           ],
           "PlusBus": [
             "260"
@@ -1577,7 +1585,7 @@
             "F 5"
           ]
         },
-        "total_lines": 10
+        "total_lines": 11
       }
     },
     {
@@ -1601,9 +1609,12 @@
         "lines": {
           "PlusBus": [
             "260"
+          ],
+          "Regionalbus": [
+            "260"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -1627,7 +1638,8 @@
         "lines": {
           "Regionalbus": [
             "241",
-            "253"
+            "253",
+            "260"
           ],
           "PlusBus": [
             "260"
@@ -1636,7 +1648,7 @@
             "Kirnitzschtalbahn"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -1698,7 +1710,8 @@
             "251",
             "252",
             "253",
-            "254"
+            "254",
+            "260"
           ],
           "PlusBus": [
             "260"
@@ -1723,7 +1736,7 @@
             "SEV U28"
           ]
         },
-        "total_lines": 17
+        "total_lines": 18
       }
     },
     {
@@ -1746,13 +1759,14 @@
         ],
         "lines": {
           "Regionalbus": [
-            "252"
+            "252",
+            "260"
           ],
           "PlusBus": [
             "260"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -2531,6 +2545,33 @@
           ]
         },
         "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.710321,
+          50.989316
+        ]
+      },
+      "properties": {
+        "id": "de:14628:1088",
+        "numeric_id": "33001088",
+        "name": "Pilotwerk",
+        "city": "Bannewitz",
+        "name_with_city": "Bannewitz Pilotwerk",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "365",
+            "366"
+          ]
+        },
+        "total_lines": 2
       }
     },
     {
@@ -4534,11 +4575,15 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "G/L (Pirna)",
             "P (Pirna)"
+          ],
+          "Regionalbus": [
+            "234"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -4587,11 +4632,15 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "G/L (Pirna)",
             "P (Pirna)"
+          ],
+          "Regionalbus": [
+            "234"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -6073,11 +6122,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -6122,14 +6174,19 @@
         "city": "Bonnewitz",
         "name_with_city": "Bonnewitz Bonnewitz Dorfplatz",
         "operators": [
-          "DVB"
+          "DVB",
+          "RVSOE"
         ],
         "lines": {
           "Stadtbus": [
+            "141",
             "83"
+          ],
+          "Regionalbus": [
+            "234"
           ]
         },
-        "total_lines": 1
+        "total_lines": 3
       }
     },
     {
@@ -6342,6 +6399,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "89",
             "B (Heidenau)"
           ],
@@ -6349,7 +6407,7 @@
             "alita 89"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -6372,10 +6430,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "B (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -6398,10 +6457,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "B (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -7618,10 +7678,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "B (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -11211,6 +11272,7 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
             "237"
@@ -11219,7 +11281,7 @@
             "264"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -11242,6 +11304,7 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
             "237"
@@ -11250,7 +11313,7 @@
             "264"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -11708,9 +11771,12 @@
           "Regionalbus": [
             "711",
             "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -11853,11 +11919,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "791"
+          ],
           "Regionalbus": [
             "791"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -13242,9 +13311,12 @@
             "237",
             "238",
             "254"
+          ],
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -13350,13 +13422,14 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "232",
             "233",
             "234",
             "236"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -13490,17 +13563,18 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "Z (Pirna)"
+          ],
           "PlusBus": [
             "219"
           ],
           "Regionalbus": [
             "207a"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -13548,17 +13622,18 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "Z (Pirna)"
+          ],
           "PlusBus": [
             "219"
           ],
           "Regionalbus": [
             "207a"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -13580,17 +13655,18 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "Z (Pirna)"
+          ],
           "PlusBus": [
             "219"
           ],
           "Regionalbus": [
             "207a"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -13640,10 +13716,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -13704,15 +13781,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "149",
+            "B (Heidenau)"
+          ],
           "Regionalbus": [
             "201",
             "202"
-          ],
-          "Stadtbus": [
-            "B (Heidenau)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -13734,13 +13812,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "149"
+          ],
           "Regionalbus": [
             "201",
             "202",
             "204"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -13762,17 +13843,19 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "149",
+            "151",
+            "A (Heidenau)",
+            "B (Heidenau)"
+          ],
           "Regionalbus": [
             "201",
             "202",
             "204"
-          ],
-          "Stadtbus": [
-            "A (Heidenau)",
-            "B (Heidenau)"
           ]
         },
-        "total_lines": 5
+        "total_lines": 7
       }
     },
     {
@@ -13824,15 +13907,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "149",
+            "B (Heidenau)"
+          ],
           "Regionalbus": [
             "201",
             "202"
-          ],
-          "Stadtbus": [
-            "B (Heidenau)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -13854,15 +13938,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "149",
+            "B (Heidenau)"
+          ],
           "Regionalbus": [
             "201",
             "202"
-          ],
-          "Stadtbus": [
-            "B (Heidenau)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -13884,11 +13969,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "238"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -13937,12 +14025,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "238",
             "239"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -14862,6 +14953,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "162",
             "86",
             "89",
@@ -14874,7 +14966,7 @@
             "alita 89"
           ]
         },
-        "total_lines": 6
+        "total_lines": 7
       }
     },
     {
@@ -14902,16 +14994,17 @@
             "2",
             "9"
           ],
+          "Stadtbus": [
+            "140",
+            "EV 12",
+            "H/S (Pirna)"
+          ],
           "PlusBus": [
             "333",
             "360"
-          ],
-          "Stadtbus": [
-            "EV 12",
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 7
+        "total_lines": 8
       }
     },
     {
@@ -17413,6 +17506,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "63",
             "83",
             "P (Pirna)"
@@ -17421,7 +17515,7 @@
             "alita 83"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -18102,6 +18196,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "61",
             "63",
             "66",
@@ -18112,7 +18207,7 @@
             "alita 63"
           ]
         },
-        "total_lines": 6
+        "total_lines": 7
       }
     },
     {
@@ -18348,6 +18443,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "66",
             "68",
             "87",
@@ -18357,7 +18453,7 @@
             "alita 68"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -19509,6 +19605,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "162",
             "66",
             "86",
@@ -19523,7 +19620,7 @@
             "alita 88"
           ]
         },
-        "total_lines": 8
+        "total_lines": 9
       }
     },
     {
@@ -20312,6 +20409,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "66",
             "88",
             "H/S (Pirna)"
@@ -20320,7 +20418,7 @@
             "353"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -20663,11 +20761,12 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "66",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -21746,6 +21845,7 @@
             "8"
           ],
           "Stadtbus": [
+            "140",
             "66",
             "H/S (Pirna)"
           ],
@@ -21803,7 +21903,7 @@
             "SEV RE2"
           ]
         },
-        "total_lines": 47
+        "total_lines": 48
       }
     },
     {
@@ -24695,6 +24795,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "65",
             "H/S (Pirna)"
           ],
@@ -24702,7 +24803,7 @@
             "alita 65"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -25733,6 +25834,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "65",
             "H/S (Pirna)"
           ],
@@ -25740,7 +25842,7 @@
             "alita 65"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -25763,10 +25865,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -26008,12 +26111,13 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "66",
             "87",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -27748,10 +27852,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "P (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -28027,6 +28132,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "63",
             "83",
             "P (Pirna)"
@@ -28035,7 +28141,7 @@
             "alita 83"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -28085,6 +28191,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "63",
             "83",
             "P (Pirna)"
@@ -28093,7 +28200,7 @@
             "alita 83"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -28123,6 +28230,7 @@
             "9"
           ],
           "Stadtbus": [
+            "140",
             "62",
             "EV 12",
             "H/S (Pirna)"
@@ -28137,7 +28245,7 @@
             "366"
           ]
         },
-        "total_lines": 12
+        "total_lines": 13
       }
     },
     {
@@ -28373,6 +28481,7 @@
             "9"
           ],
           "Stadtbus": [
+            "140",
             "62",
             "68",
             "EV 12",
@@ -28384,7 +28493,7 @@
             "477"
           ]
         },
-        "total_lines": 17
+        "total_lines": 18
       }
     },
     {
@@ -28420,6 +28529,7 @@
             "9"
           ],
           "Stadtbus": [
+            "140",
             "62",
             "68",
             "H/S (Pirna)"
@@ -28429,7 +28539,7 @@
             "360"
           ]
         },
-        "total_lines": 15
+        "total_lines": 16
       }
     },
     {
@@ -28552,6 +28662,7 @@
             "9"
           ],
           "Stadtbus": [
+            "140",
             "66",
             "88",
             "H/S (Pirna)"
@@ -28564,7 +28675,7 @@
             "alita 88"
           ]
         },
-        "total_lines": 11
+        "total_lines": 12
       }
     },
     {
@@ -28588,6 +28699,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "162",
             "66",
             "86",
@@ -28603,7 +28715,7 @@
             "alita 88"
           ]
         },
-        "total_lines": 9
+        "total_lines": 10
       }
     },
     {
@@ -28892,6 +29004,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "63",
             "83",
             "P (Pirna)"
@@ -28900,7 +29013,7 @@
             "alita 83"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -31286,12 +31399,13 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "66",
             "87",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -31640,11 +31754,12 @@
             "11"
           ],
           "Stadtbus": [
+            "140",
             "66",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -31791,10 +31906,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "P (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -31817,10 +31933,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "P (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -32322,12 +32439,13 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "66",
             "87",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -32619,11 +32737,12 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "66",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -32673,6 +32792,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "162",
             "86",
             "H/S (Pirna)"
@@ -32681,7 +32801,7 @@
             "386"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -32931,6 +33051,10 @@
             "7",
             "9"
           ],
+          "Stadtbus": [
+            "140",
+            "H/S (Pirna)"
+          ],
           "PlusBus": [
             "261",
             "333",
@@ -32939,12 +33063,9 @@
           "Regionalbus": [
             "365",
             "366"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 16
+        "total_lines": 17
       }
     },
     {
@@ -33134,11 +33255,12 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "66",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -34746,13 +34868,14 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "232",
             "233",
             "234",
             "236"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -34777,7 +34900,8 @@
         "lines": {
           "Regionalbus": [
             "226",
-            "234"
+            "234",
+            "236"
           ],
           "R-Bahn": [
             "RB71"
@@ -34786,7 +34910,7 @@
             "RB71"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -34866,10 +34990,11 @@
         "lines": {
           "Regionalbus": [
             "226",
-            "234"
+            "234",
+            "236"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -34894,10 +35019,11 @@
           "Regionalbus": [
             "226",
             "233",
-            "234"
+            "234",
+            "236"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -35196,6 +35322,7 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
             "237"
@@ -35204,7 +35331,7 @@
             "264"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -35227,6 +35354,7 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
             "237"
@@ -35235,7 +35363,7 @@
             "264"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -35258,8 +35386,12 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
+            "237"
+          ],
+          "PlusBus": [
             "237"
           ],
           "Taktbus": [
@@ -35267,7 +35399,7 @@
             "267"
           ]
         },
-        "total_lines": 5
+        "total_lines": 7
       }
     },
     {
@@ -35290,15 +35422,20 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
             "237"
           ],
+          "PlusBus": [
+            "237"
+          ],
           "Taktbus": [
+            "264",
             "267"
           ]
         },
-        "total_lines": 4
+        "total_lines": 7
       }
     },
     {
@@ -35321,10 +35458,11 @@
         ],
         "lines": {
           "Regionalbus": [
-            "233"
+            "233",
+            "236"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -35347,10 +35485,11 @@
         ],
         "lines": {
           "Regionalbus": [
-            "233"
+            "233",
+            "236"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -35457,9 +35596,12 @@
             "757",
             "789",
             "795"
+          ],
+          "Anruflinienbus": [
+            "789"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -35485,9 +35627,12 @@
             "757",
             "789",
             "795"
+          ],
+          "Anruflinienbus": [
+            "789"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -35790,11 +35935,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "791"
+          ],
           "Regionalbus": [
             "791"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -39175,6 +39323,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.390184,
+          51.369942
+        ]
+      },
+      "properties": {
+        "id": "de:14625:6977",
+        "numeric_id": "33006977",
+        "name": "Campingpark",
+        "city": "Friedersdorf b HY",
+        "name_with_city": "Friedersdorf b HY Campingpark",
+        "operators": [
+          "RBO"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "775",
+            "777",
+            "785"
+          ]
+        },
+        "total_lines": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.38757,
           51.361445
         ]
@@ -39891,10 +40067,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "B (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -39917,10 +40094,14 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "B (Heidenau)"
+          ],
+          "Regionalbus": [
+            "202"
           ]
         },
-        "total_lines": 1
+        "total_lines": 3
       }
     },
     {
@@ -41021,13 +41202,66 @@
         ],
         "lines": {
           "Regionalbus": [
+            "369",
             "386"
           ],
           "PlusBus": [
             "388"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.76378,
+          50.849953
+        ]
+      },
+      "properties": {
+        "id": "de:14628:1941",
+        "numeric_id": "33001941",
+        "name": "Prießnitztalhalle",
+        "city": "Glashütte (Sachs)",
+        "name_with_city": "Glashütte (Sachs) Prießnitztalhalle",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "369"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.756773,
+          50.84549
+        ]
+      },
+      "properties": {
+        "id": "de:14628:1939",
+        "numeric_id": "33001939",
+        "name": "Rückhaltebecken",
+        "city": "Glashütte (Sachs)",
+        "name_with_city": "Glashütte (Sachs) Rückhaltebecken",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "369"
+          ]
+        },
+        "total_lines": 1
       }
     },
     {
@@ -41905,10 +42139,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "B (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -42009,11 +42244,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Regionalbus": [
+            "234"
+          ],
           "Stadtbus": [
             "G/L (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -42036,11 +42274,13 @@
         ],
         "lines": {
           "Stadtbus": [
+            "141",
+            "143",
             "G/L (Pirna)",
             "P (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -42059,14 +42299,19 @@
         "city": "Graupa",
         "name_with_city": "Graupa Bonnewitzer Straße",
         "operators": [
-          "DVB"
+          "DVB",
+          "RVSOE"
         ],
         "lines": {
           "Stadtbus": [
+            "141",
             "83"
+          ],
+          "Regionalbus": [
+            "234"
           ]
         },
-        "total_lines": 1
+        "total_lines": 3
       }
     },
     {
@@ -42090,14 +42335,44 @@
         ],
         "lines": {
           "Stadtbus": [
+            "143",
             "83",
             "G/L (Pirna)"
+          ],
+          "Regionalbus": [
+            "234"
           ],
           "Anruflinientaxi": [
             "alita 83"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.924588,
+          50.994308
+        ]
+      },
+      "properties": {
+        "id": "de:14628:3006",
+        "numeric_id": "33003006",
+        "name": "Lindenallee",
+        "city": "Graupa",
+        "name_with_city": "Graupa Lindenallee",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "143"
+          ]
+        },
+        "total_lines": 1
       }
     },
     {
@@ -42120,10 +42395,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "141",
             "G/L (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -42147,14 +42423,18 @@
         ],
         "lines": {
           "Stadtbus": [
+            "143",
             "83",
             "G/L (Pirna)"
+          ],
+          "Regionalbus": [
+            "234"
           ],
           "Anruflinientaxi": [
             "alita 83"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -42178,15 +42458,19 @@
         ],
         "lines": {
           "Stadtbus": [
+            "143",
             "83",
             "G/L (Pirna)",
             "P (Pirna)"
+          ],
+          "Regionalbus": [
+            "234"
           ],
           "Anruflinientaxi": [
             "alita 83"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -46817,11 +47101,12 @@
         ],
         "lines": {
           "Stadtbus": [
+            "157",
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -46845,7 +47130,11 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "236",
+            "237"
+          ],
+          "PlusBus": [
             "237"
           ],
           "Ersatzverkehr": [
@@ -46855,7 +47144,7 @@
             "U28"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -46878,11 +47167,15 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "236",
+            "237"
+          ],
+          "PlusBus": [
             "237"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -46905,11 +47198,15 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "236",
+            "237"
+          ],
+          "PlusBus": [
             "237"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -46933,9 +47230,12 @@
         "lines": {
           "PlusBus": [
             "260"
+          ],
+          "Regionalbus": [
+            "260"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -47518,12 +47818,13 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "236",
             "237",
             "254"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -47546,6 +47847,7 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "232",
             "233",
             "236",
@@ -47553,7 +47855,7 @@
             "254"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -47601,17 +47903,19 @@
           "RVSOE"
         ],
         "lines": {
-          "Regionalbus": [
-            "201",
-            "202"
-          ],
           "Stadtbus": [
+            "140",
+            "151",
             "A (Heidenau)",
             "B (Heidenau)",
             "H/S (Pirna)"
+          ],
+          "Regionalbus": [
+            "201",
+            "202"
           ]
         },
-        "total_lines": 5
+        "total_lines": 7
       }
     },
     {
@@ -47634,10 +47938,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -47662,6 +47967,8 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
+            "151",
             "65",
             "86",
             "A (Heidenau)",
@@ -47691,7 +47998,7 @@
             "SEV S1"
           ]
         },
-        "total_lines": 17
+        "total_lines": 19
       }
     },
     {
@@ -47713,14 +48020,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "151",
+            "A (Heidenau)"
+          ],
           "Regionalbus": [
             "204"
-          ],
-          "Stadtbus": [
-            "A (Heidenau)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -47743,10 +48051,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -47769,10 +48078,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -47795,10 +48105,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -47848,10 +48159,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -47904,10 +48216,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -47930,11 +48243,13 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
+            "151",
             "A (Heidenau)",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -47983,11 +48298,13 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
+            "151",
             "A (Heidenau)",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -48010,10 +48327,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48035,14 +48353,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "151",
+            "A (Heidenau)"
+          ],
           "Regionalbus": [
             "204"
-          ],
-          "Stadtbus": [
-            "A (Heidenau)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -48065,10 +48384,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48090,14 +48410,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "151",
+            "A (Heidenau)"
+          ],
           "Regionalbus": [
             "204"
-          ],
-          "Stadtbus": [
-            "A (Heidenau)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -48120,10 +48441,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48146,10 +48468,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48172,10 +48495,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48198,10 +48522,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48225,12 +48550,13 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "65",
             "86",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -48253,14 +48579,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "H/S (Pirna)"
+          ],
           "Ersatzverkehr": [
             "SEV S1"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -48283,10 +48610,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48309,10 +48637,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48355,10 +48684,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48381,11 +48711,13 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
+            "151",
             "A (Heidenau)",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -48408,18 +48740,19 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "151",
+            "A (Heidenau)"
+          ],
           "S-Bahn": [
             "S1",
             "S2"
           ],
           "Ersatzverkehr": [
             "SEV S1"
-          ],
-          "Stadtbus": [
-            "A (Heidenau)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -48469,10 +48802,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48495,10 +48829,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48521,10 +48856,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48547,10 +48883,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "151",
             "A (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -48794,14 +49131,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Regionalbus": [
+            "218",
+            "247"
+          ],
           "PlusBus": [
             "219"
-          ],
-          "Regionalbus": [
-            "247"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -48850,14 +49188,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Regionalbus": [
+            "218",
+            "247"
+          ],
           "PlusBus": [
             "219"
-          ],
-          "Regionalbus": [
-            "247"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -49023,10 +49362,11 @@
         "lines": {
           "Regionalbus": [
             "226",
-            "234"
+            "234",
+            "236"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -49050,10 +49390,11 @@
         "lines": {
           "Regionalbus": [
             "226",
-            "234"
+            "234",
+            "236"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -50251,16 +50592,20 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
             "237",
             "254"
           ],
+          "PlusBus": [
+            "237"
+          ],
           "Taktbus": [
             "264"
           ]
         },
-        "total_lines": 5
+        "total_lines": 7
       }
     },
     {
@@ -50283,16 +50628,20 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
             "237",
             "254"
           ],
+          "PlusBus": [
+            "237"
+          ],
           "Taktbus": [
             "264"
           ]
         },
-        "total_lines": 5
+        "total_lines": 7
       }
     },
     {
@@ -50345,12 +50694,16 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "236",
             "237",
             "254"
+          ],
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -50373,12 +50726,13 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "236",
             "237",
             "254"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -50400,12 +50754,15 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "237"
+          ],
           "Regionalbus": [
             "237",
             "254"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -50428,12 +50785,13 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "236",
             "237",
             "254"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -50456,15 +50814,19 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
+            "237"
+          ],
+          "PlusBus": [
             "237"
           ],
           "Taktbus": [
             "264"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -51176,10 +51538,11 @@
             "779"
           ],
           "Stadtbus": [
-            "3 (Hoyerswerda)"
+            "3 (Hoyerswerda)",
+            "4 (Hoyerswerda)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -51563,9 +51926,15 @@
         "name": "Hufelandstraße",
         "city": "Hoyerswerda",
         "name_with_city": "Hoyerswerda Hufelandstraße",
-        "operators": [],
-        "lines": {},
-        "total_lines": 0
+        "operators": [
+          "VGH"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "4 (Hoyerswerda)"
+          ]
+        },
+        "total_lines": 1
       }
     },
     {
@@ -51917,6 +52286,32 @@
         "lines": {
           "Stadtbus": [
             "1 (Hoyerswerda)"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.25294,
+          51.43248
+        ]
+      },
+      "properties": {
+        "id": "de:14625:8008",
+        "numeric_id": "33008008",
+        "name": "Lausitzbad",
+        "city": "Hoyerswerda",
+        "name_with_city": "Hoyerswerda Lausitzbad",
+        "operators": [
+          "VGH"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "4 (Hoyerswerda)"
           ]
         },
         "total_lines": 1
@@ -52434,10 +52829,11 @@
         ],
         "lines": {
           "Stadtbus": [
-            "3 (Hoyerswerda)"
+            "3 (Hoyerswerda)",
+            "4 (Hoyerswerda)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -53105,10 +53501,11 @@
         "lines": {
           "Regionalbus": [
             "343",
+            "375",
             "382"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -53816,6 +54213,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.737316,
+          50.844106
+        ]
+      },
+      "properties": {
+        "id": "de:14628:1957",
+        "numeric_id": "33001957",
+        "name": "Bretthäusl",
+        "city": "Johnsbach (Sachs)",
+        "name_with_city": "Johnsbach (Sachs) Bretthäusl",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "369"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.74002,
           50.835551
         ]
@@ -53826,9 +54249,15 @@
         "name": "Niederdorf",
         "city": "Johnsbach (Sachs)",
         "name_with_city": "Johnsbach (Sachs) Niederdorf",
-        "operators": [],
-        "lines": {},
-        "total_lines": 0
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "369"
+          ]
+        },
+        "total_lines": 1
       }
     },
     {
@@ -54240,6 +54669,9 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ],
@@ -54247,7 +54679,7 @@
             "21 (Kamenz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -54291,7 +54723,9 @@
             "791"
           ],
           "Anruflinienbus": [
-            "788"
+            "788",
+            "789",
+            "791"
           ],
           "Stadtbus": [
             "21 (Kamenz)",
@@ -54305,7 +54739,7 @@
             "SEV S8"
           ]
         },
-        "total_lines": 20
+        "total_lines": 22
       }
     },
     {
@@ -54510,11 +54944,14 @@
             "790",
             "791"
           ],
+          "Anruflinienbus": [
+            "791"
+          ],
           "Stadtbus": [
             "21 (Kamenz)"
           ]
         },
-        "total_lines": 12
+        "total_lines": 13
       }
     },
     {
@@ -54536,6 +54973,9 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ],
@@ -54544,7 +54984,7 @@
             "22 (Kamenz)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -54713,6 +55153,9 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ],
@@ -54720,7 +55163,7 @@
             "21 (Kamenz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -54785,11 +55228,15 @@
             "790",
             "791"
           ],
+          "Anruflinienbus": [
+            "789",
+            "791"
+          ],
           "Stadtbus": [
             "23 (Kamenz)"
           ]
         },
-        "total_lines": 12
+        "total_lines": 14
       }
     },
     {
@@ -54861,13 +55308,17 @@
             "790",
             "791"
           ],
+          "Anruflinienbus": [
+            "789",
+            "791"
+          ],
           "Stadtbus": [
             "21 (Kamenz)",
             "22 (Kamenz)",
             "23 (Kamenz)"
           ]
         },
-        "total_lines": 14
+        "total_lines": 16
       }
     },
     {
@@ -55084,11 +55535,14 @@
             "790",
             "791"
           ],
+          "Anruflinienbus": [
+            "789"
+          ],
           "Stadtbus": [
             "22 (Kamenz)"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -55127,12 +55581,16 @@
             "790",
             "791"
           ],
+          "Anruflinienbus": [
+            "789",
+            "791"
+          ],
           "Stadtbus": [
             "21 (Kamenz)",
             "23 (Kamenz)"
           ]
         },
-        "total_lines": 13
+        "total_lines": 15
       }
     },
     {
@@ -56483,10 +56941,11 @@
             "164"
           ],
           "Regionalbus": [
-            "337"
+            "337",
+            "346"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -57841,11 +58300,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "149"
+          ],
           "Regionalbus": [
             "204"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -58583,7 +59045,11 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Taktbus": [
+            "264",
             "267"
           ],
           "Ersatzverkehr": [
@@ -58591,7 +59057,7 @@
             "SEV U28"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -58614,10 +59080,11 @@
         ],
         "lines": {
           "Taktbus": [
+            "264",
             "267"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -58640,10 +59107,11 @@
         ],
         "lines": {
           "Taktbus": [
+            "264",
             "267"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -58694,11 +59162,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Taktbus": [
+            "264",
             "267"
           ]
         },
-        "total_lines": 1
+        "total_lines": 3
       }
     },
     {
@@ -59795,9 +60267,12 @@
             "712",
             "780",
             "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -59846,15 +60321,22 @@
           "SchmidtSchwarz GmbH & CO. KG"
         ],
         "lines": {
+          "PlusBus": [
+            "500"
+          ],
           "TaktBus": [
             "504"
           ],
           "Regionalbus": [
             "712",
-            "780"
+            "780",
+            "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 3
+        "total_lines": 6
       }
     },
     {
@@ -59922,9 +60404,12 @@
             "780",
             "785",
             "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 9
+        "total_lines": 10
       }
     },
     {
@@ -59974,11 +60459,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "149"
+          ],
           "Regionalbus": [
             "204"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -60035,11 +60523,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "149"
+          ],
           "Regionalbus": [
             "204"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -61349,9 +61840,12 @@
           "Regionalbus": [
             "710",
             "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -63447,9 +63941,12 @@
         "lines": {
           "PlusBus": [
             "260"
+          ],
+          "Regionalbus": [
+            "260"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -63534,9 +64031,12 @@
             "773",
             "774",
             "789"
+          ],
+          "Anruflinienbus": [
+            "789"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -64235,11 +64735,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -64486,9 +64989,12 @@
             "237",
             "238",
             "254"
+          ],
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -64510,6 +65016,9 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "237"
+          ],
           "Regionalbus": [
             "237",
             "239",
@@ -64517,7 +65026,7 @@
             "P+R"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -64539,13 +65048,16 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "237"
+          ],
           "Regionalbus": [
             "237",
             "238",
             "254"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -64567,13 +65079,16 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "237"
+          ],
           "Regionalbus": [
             "237",
             "238",
             "254"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -64595,13 +65110,16 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "237"
+          ],
           "Regionalbus": [
             "237",
             "238",
             "254"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -64650,6 +65168,9 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "237"
+          ],
           "Regionalbus": [
             "237",
             "239",
@@ -64657,7 +65178,7 @@
             "P+R"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -64853,12 +65374,16 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
             "237"
+          ],
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -67452,6 +67977,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.47013,
+          51.165961
+        ]
+      },
+      "properties": {
+        "id": "de:14627:4049",
+        "numeric_id": "33004049",
+        "name": "Albrechtsburg / Dom",
+        "city": "Meißen",
+        "name_with_city": "Meißen Albrechtsburg / Dom",
+        "operators": [
+          "VGM"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "E (Meißen)"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.474424,
           51.164046
         ]
@@ -67797,6 +68348,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.49266,
+          51.15524
+        ]
+      },
+      "properties": {
+        "id": "de:14627:4492",
+        "numeric_id": "33004492",
+        "name": "Berglehne",
+        "city": "Meißen",
+        "name_with_city": "Meißen Berglehne",
+        "operators": [
+          "VGM"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "A (Meißen)",
+            "B (Meißen)"
+          ]
+        },
+        "total_lines": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.485123,
           51.155398
         ]
@@ -68040,6 +68618,32 @@
           ]
         },
         "total_lines": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.470247,
+          51.165032
+        ]
+      },
+      "properties": {
+        "id": "de:14627:4037",
+        "numeric_id": "33004037",
+        "name": "Cafe Zieger",
+        "city": "Meißen",
+        "name_with_city": "Meißen Cafe Zieger",
+        "operators": [
+          "VGM"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "E (Meißen)"
+          ]
+        },
+        "total_lines": 1
       }
     },
     {
@@ -69165,6 +69769,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.470211,
+          51.163049
+        ]
+      },
+      "properties": {
+        "id": "de:14627:4017",
+        "numeric_id": "33004017",
+        "name": "Markt",
+        "city": "Meißen",
+        "name_with_city": "Meißen Markt",
+        "operators": [
+          "VGM"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "E (Meißen)"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.498121,
           51.158333
         ]
@@ -69212,6 +69842,59 @@
             "Sv254"
           ],
           "Stadtbus": [
+            "B (Meißen)"
+          ]
+        },
+        "total_lines": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.469187,
+          51.164902
+        ]
+      },
+      "properties": {
+        "id": "de:14627:4028",
+        "numeric_id": "33004028",
+        "name": "Meißner Burgstuben",
+        "city": "Meißen",
+        "name_with_city": "Meißen Meißner Burgstuben",
+        "operators": [
+          "VGM"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "E (Meißen)"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.497699,
+          51.153989
+        ]
+      },
+      "properties": {
+        "id": "de:14627:4479",
+        "numeric_id": "33004479",
+        "name": "Mittelberg",
+        "city": "Meißen",
+        "name_with_city": "Meißen Mittelberg",
+        "operators": [
+          "VGM"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "A (Meißen)",
             "B (Meißen)"
           ]
         },
@@ -69442,10 +70125,11 @@
             "418"
           ],
           "Stadtbus": [
-            "C (Meißen)"
+            "C (Meißen)",
+            "E (Meißen)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -69600,6 +70284,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.47234,
+          51.162136
+        ]
+      },
+      "properties": {
+        "id": "de:14627:4089",
+        "numeric_id": "33004089",
+        "name": "Roßmarkt",
+        "city": "Meißen",
+        "name_with_city": "Meißen Roßmarkt",
+        "operators": [
+          "VGM"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "E (Meißen)"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.481997,
           51.16315
         ]
@@ -69664,10 +70374,11 @@
           ],
           "Stadtbus": [
             "A (Meißen)",
-            "C (Meißen)"
+            "C (Meißen)",
+            "E (Meißen)"
           ]
         },
-        "total_lines": 15
+        "total_lines": 16
       }
     },
     {
@@ -70644,11 +71355,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "149"
+          ],
           "Regionalbus": [
             "204"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -70673,11 +71387,14 @@
           "Taktbus": [
             "534"
           ],
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -70985,9 +71702,12 @@
         "lines": {
           "PlusBus": [
             "260"
+          ],
+          "Regionalbus": [
+            "260"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -72735,9 +73455,12 @@
             "790",
             "791",
             "796"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -73546,11 +74269,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "263 b"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -73603,11 +74329,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "263 b"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -73630,6 +74359,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "234",
             "263",
@@ -73653,7 +74385,7 @@
             "SEV U28"
           ]
         },
-        "total_lines": 10
+        "total_lines": 11
       }
     },
     {
@@ -73675,6 +74407,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Taktbus": [
             "264",
             "267"
@@ -73683,7 +74418,7 @@
             "263 b"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -73705,11 +74440,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "263 b"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -73761,11 +74499,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "263 b"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -73787,11 +74528,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "263 b"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -73813,11 +74557,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "263 b"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -73839,6 +74586,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "234",
             "263",
@@ -73851,7 +74601,7 @@
             "264"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -73873,6 +74623,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "263",
             "263 b"
@@ -73881,7 +74634,7 @@
             "264"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -73903,6 +74656,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "234",
             "263",
@@ -73912,7 +74668,7 @@
             "267"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -73934,12 +74690,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Taktbus": [
             "264",
             "267"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -73961,6 +74720,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "234",
             "263",
@@ -73970,7 +74732,7 @@
             "267"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -74044,11 +74806,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "263 b"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -74070,6 +74835,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "234",
             "263",
@@ -74079,7 +74847,7 @@
             "267"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -74101,6 +74869,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "234",
             "263",
@@ -74114,7 +74885,7 @@
             "267"
           ]
         },
-        "total_lines": 6
+        "total_lines": 7
       }
     },
     {
@@ -74136,6 +74907,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Taktbus": [
             "264"
           ],
@@ -74143,7 +74917,7 @@
             "263 b"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -74165,11 +74939,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "263 b"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -74191,11 +74968,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "263 b"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -74243,6 +75023,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Regionalbus": [
             "234",
             "263",
@@ -74256,7 +75039,7 @@
             "267"
           ]
         },
-        "total_lines": 6
+        "total_lines": 7
       }
     },
     {
@@ -75394,11 +76177,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "791"
+          ],
           "Regionalbus": [
             "791"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -78187,11 +78973,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -78433,6 +79222,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.288262,
+          50.925516
+        ]
+      },
+      "properties": {
+        "id": "de:14628:3978",
+        "numeric_id": "33003978",
+        "name": "Abzw Ottendorf",
+        "city": "Ottendorf (Sebnitz)",
+        "name_with_city": "Ottendorf (Sebnitz) Abzw Ottendorf",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "241",
+            "269"
+          ]
+        },
+        "total_lines": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.288648,
           50.925335
         ]
@@ -78528,6 +79344,84 @@
         "lines": {
           "Regionalbus": [
             "241"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.288603,
+          50.943944
+        ]
+      },
+      "properties": {
+        "id": "de:14628:3971",
+        "numeric_id": "33003971",
+        "name": "Ortsmitte",
+        "city": "Ottendorf (Sebnitz)",
+        "name_with_city": "Ottendorf (Sebnitz) Ortsmitte",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "269"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.291603,
+          50.944164
+        ]
+      },
+      "properties": {
+        "id": "de:14628:3969",
+        "numeric_id": "33003969",
+        "name": "Ottendorfer Hütte",
+        "city": "Ottendorf (Sebnitz)",
+        "name_with_city": "Ottendorf (Sebnitz) Ottendorfer Hütte",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "269"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.29782,
+          50.943423
+        ]
+      },
+      "properties": {
+        "id": "de:14628:3972",
+        "numeric_id": "33003972",
+        "name": "Steinbruch",
+        "city": "Ottendorf (Sebnitz)",
+        "name_with_city": "Ottendorf (Sebnitz) Steinbruch",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "269"
           ]
         },
         "total_lines": 1
@@ -79004,14 +79898,18 @@
         "city": "Ottendorf-Okrilla",
         "name_with_city": "Ottendorf-Okrilla Geldroper Straße",
         "operators": [
+          "DVB",
           "RBO"
         ],
         "lines": {
+          "Stadtbus": [
+            "78"
+          ],
           "Regionalbus": [
             "761"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -79119,10 +80017,11 @@
             "78"
           ],
           "Regionalbus": [
+            "761",
             "769"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -79379,9 +80278,12 @@
           "Regionalbus": [
             "773",
             "789"
+          ],
+          "Anruflinienbus": [
+            "789"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -80615,10 +81517,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "141",
             "G/L (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -80640,15 +81543,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "141",
+            "H/S (Pirna)"
+          ],
           "Regionalbus": [
             "241",
             "246"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -80670,16 +81575,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -80701,16 +81607,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -80732,16 +81639,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -80763,11 +81671,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "149"
+          ],
           "Regionalbus": [
             "204"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -80789,16 +81700,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -80820,18 +81732,20 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "147",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "205",
             "207a"
           ],
           "PlusBus": [
             "219"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -80853,16 +81767,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -80885,10 +81800,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "Z (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -80946,16 +81862,18 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "141",
+            "H/S (Pirna)"
+          ],
           "Regionalbus": [
             "241",
             "245",
             "246"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -80977,6 +81895,20 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "141",
+            "142",
+            "146",
+            "147",
+            "149",
+            "G/L (Pirna)",
+            "H/S (Pirna)",
+            "M (Pirna)",
+            "N (Pirna)",
+            "P (Pirna)",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
@@ -80989,17 +81921,9 @@
           ],
           "PlusBus": [
             "219"
-          ],
-          "Stadtbus": [
-            "G/L (Pirna)",
-            "H/S (Pirna)",
-            "M (Pirna)",
-            "N (Pirna)",
-            "P (Pirna)",
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 15
+        "total_lines": 21
       }
     },
     {
@@ -81021,6 +81945,13 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "146",
+            "147",
+            "N (Pirna)",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "205",
             "209",
@@ -81030,13 +81961,9 @@
           ],
           "PlusBus": [
             "219"
-          ],
-          "Stadtbus": [
-            "N (Pirna)",
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 8
+        "total_lines": 11
       }
     },
     {
@@ -81058,6 +81985,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "226",
             "234",
@@ -81065,9 +81995,12 @@
             "237",
             "238",
             "254"
+          ],
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 6
+        "total_lines": 8
       }
     },
     {
@@ -81089,16 +82022,18 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "147",
+            "M (Pirna)"
+          ],
           "Regionalbus": [
             "237",
             "238",
-            "246"
-          ],
-          "Stadtbus": [
-            "M (Pirna)"
+            "246",
+            "254"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -81148,10 +82083,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "147",
             "M (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -81173,17 +82109,20 @@
           "RVSOE"
         ],
         "lines": {
-          "Regionalbus": [
-            "246",
-            "207a"
-          ],
           "Stadtbus": [
+            "140",
+            "141",
+            "142",
             "G/L (Pirna)",
             "H/S (Pirna)",
             "P (Pirna)"
+          ],
+          "Regionalbus": [
+            "246",
+            "207a"
           ]
         },
-        "total_lines": 5
+        "total_lines": 8
       }
     },
     {
@@ -81231,6 +82170,11 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "147",
+            "M (Pirna)"
+          ],
           "Regionalbus": [
             "226",
             "236",
@@ -81238,11 +82182,11 @@
             "238",
             "254"
           ],
-          "Stadtbus": [
-            "M (Pirna)"
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 6
+        "total_lines": 9
       }
     },
     {
@@ -81264,14 +82208,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "147",
+            "M (Pirna)"
+          ],
           "Regionalbus": [
             "238"
-          ],
-          "Stadtbus": [
-            "M (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -81293,14 +82238,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "147",
+            "M (Pirna)"
+          ],
           "Regionalbus": [
             "238"
-          ],
-          "Stadtbus": [
-            "M (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -81322,6 +82268,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "226",
             "236",
@@ -81329,9 +82278,12 @@
             "238",
             "246",
             "254"
+          ],
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 6
+        "total_lines": 8
       }
     },
     {
@@ -81353,16 +82305,54 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "141",
+            "143",
+            "G/L (Pirna)",
+            "M (Pirna)"
+          ],
           "Regionalbus": [
             "226",
             "234",
+            "236",
             "237",
             "238",
-            "246"
-          ],
+            "246",
+            "254"
+          ]
+        },
+        "total_lines": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.932726,
+          50.967982
+        ]
+      },
+      "properties": {
+        "id": "de:14628:3466",
+        "numeric_id": "33003466",
+        "name": "Copitz Lindenstraße (Hp Copitz)",
+        "city": "Pirna",
+        "name_with_city": "Pirna Copitz Lindenstraße (Hp Copitz)",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
           "Stadtbus": [
-            "G/L (Pirna)",
-            "M (Pirna)"
+            "140",
+            "141",
+            "142",
+            "143"
+          ],
+          "Regionalbus": [
+            "236",
+            "238",
+            "254"
           ]
         },
         "total_lines": 7
@@ -81387,6 +82377,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "226",
             "236",
@@ -81394,9 +82387,12 @@
             "238",
             "246",
             "254"
+          ],
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 6
+        "total_lines": 8
       }
     },
     {
@@ -81418,6 +82414,9 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "226",
             "234",
@@ -81425,9 +82424,12 @@
             "237",
             "238",
             "254"
+          ],
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 6
+        "total_lines": 8
       }
     },
     {
@@ -81450,10 +82452,14 @@
         ],
         "lines": {
           "Stadtbus": [
+            "141",
             "G/L (Pirna)"
+          ],
+          "Regionalbus": [
+            "234"
           ]
         },
-        "total_lines": 1
+        "total_lines": 3
       }
     },
     {
@@ -81475,19 +82481,22 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "141",
+            "143",
+            "G/L (Pirna)",
+            "M (Pirna)"
+          ],
           "Regionalbus": [
             "234",
             "237",
             "238",
             "241",
-            "246"
-          ],
-          "Stadtbus": [
-            "G/L (Pirna)",
-            "M (Pirna)"
+            "246",
+            "254"
           ]
         },
-        "total_lines": 7
+        "total_lines": 10
       }
     },
     {
@@ -81509,16 +82518,19 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "141",
+            "143",
+            "G/L (Pirna)"
+          ],
           "Regionalbus": [
             "237",
             "238",
-            "241"
-          ],
-          "Stadtbus": [
-            "G/L (Pirna)"
+            "241",
+            "254"
           ]
         },
-        "total_lines": 4
+        "total_lines": 7
       }
     },
     {
@@ -81540,6 +82552,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "141",
+            "142",
+            "143",
+            "146",
+            "G/L (Pirna)",
+            "H/S (Pirna)",
+            "M (Pirna)",
+            "P (Pirna)"
+          ],
           "Regionalbus": [
             "226",
             "234",
@@ -81549,14 +82572,11 @@
             "246",
             "254"
           ],
-          "Stadtbus": [
-            "G/L (Pirna)",
-            "H/S (Pirna)",
-            "M (Pirna)",
-            "P (Pirna)"
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 11
+        "total_lines": 17
       }
     },
     {
@@ -81579,10 +82599,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "147",
             "M (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -81604,14 +82625,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "147",
+            "M (Pirna)"
+          ],
           "Regionalbus": [
             "238"
-          ],
-          "Stadtbus": [
-            "M (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -81633,15 +82655,17 @@
           "RVSOE"
         ],
         "lines": {
-          "Regionalbus": [
-            "234"
-          ],
           "Stadtbus": [
+            "141",
+            "147",
             "G/L (Pirna)",
             "M (Pirna)"
+          ],
+          "Regionalbus": [
+            "234"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -81663,15 +82687,16 @@
           "RVSOE"
         ],
         "lines": {
-          "Regionalbus": [
-            "234"
-          ],
           "Stadtbus": [
+            "143",
             "G/L (Pirna)",
             "M (Pirna)"
+          ],
+          "Regionalbus": [
+            "234"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -81693,16 +82718,19 @@
           "RVSOE"
         ],
         "lines": {
-          "Regionalbus": [
-            "246"
-          ],
           "Stadtbus": [
+            "140",
+            "141",
+            "142",
             "G/L (Pirna)",
             "H/S (Pirna)",
             "P (Pirna)"
+          ],
+          "Regionalbus": [
+            "246"
           ]
         },
-        "total_lines": 4
+        "total_lines": 7
       }
     },
     {
@@ -81724,14 +82752,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "H/S (Pirna)"
+          ],
           "Regionalbus": [
             "204"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -81754,10 +82783,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "Z (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -81779,16 +82809,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -81836,16 +82867,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -81864,9 +82896,13 @@
         "city": "Pirna",
         "name_with_city": "Pirna Hp Copitz",
         "operators": [
-          "DB Regio AG Südost"
+          "DB Regio AG Südost",
+          "RVSOE"
         ],
         "lines": {
+          "Regionalbus": [
+            "238"
+          ],
           "R-Bahn": [
             "RB71"
           ],
@@ -81874,7 +82910,7 @@
             "RB71"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -81926,10 +82962,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "141",
             "G/L (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -81952,10 +82989,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "141",
             "G/L (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -81978,10 +83016,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "141",
             "G/L (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -82003,16 +83042,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -82034,15 +83074,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "141",
+            "H/S (Pirna)"
+          ],
           "Regionalbus": [
             "241",
             "246"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -82065,10 +83107,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "Z (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -82090,16 +83133,18 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "141",
+            "H/S (Pirna)"
+          ],
           "Regionalbus": [
             "241",
             "245",
             "246"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -82122,10 +83167,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "141",
             "G/L (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -82147,18 +83193,20 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "147",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "205",
             "207a"
           ],
           "PlusBus": [
             "219"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -82180,14 +83228,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "147",
+            "M (Pirna)"
+          ],
           "Regionalbus": [
             "238"
-          ],
-          "Stadtbus": [
-            "M (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -82209,14 +83258,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "147",
+            "M (Pirna)"
+          ],
           "Regionalbus": [
             "238"
-          ],
-          "Stadtbus": [
-            "M (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -82238,11 +83288,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "238"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -82264,16 +83317,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -82295,15 +83349,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -82325,15 +83380,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -82355,16 +83411,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -82387,10 +83444,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "Z (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -82477,16 +83535,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -82508,6 +83567,12 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "146",
+            "147",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
@@ -82516,12 +83581,9 @@
           ],
           "PlusBus": [
             "219"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 6
+        "total_lines": 9
       }
     },
     {
@@ -82543,18 +83605,21 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "141",
+            "143",
+            "G/L (Pirna)",
+            "M (Pirna)"
+          ],
           "Regionalbus": [
             "234",
             "237",
             "238",
-            "246"
-          ],
-          "Stadtbus": [
-            "G/L (Pirna)",
-            "M (Pirna)"
+            "246",
+            "254"
           ]
         },
-        "total_lines": 6
+        "total_lines": 9
       }
     },
     {
@@ -82596,16 +83661,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -82628,10 +83694,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "140",
             "H/S (Pirna)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -82653,14 +83720,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "141",
+            "H/S (Pirna)"
+          ],
           "Regionalbus": [
             "246"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -82682,15 +83751,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "H/S (Pirna)"
+          ],
           "Regionalbus": [
             "245",
             "246"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -82712,14 +83782,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "141",
+            "H/S (Pirna)"
+          ],
           "Regionalbus": [
             "246"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -82741,14 +83813,17 @@
           "RVSOE"
         ],
         "lines": {
-          "Regionalbus": [
-            "246"
-          ],
           "Stadtbus": [
+            "140",
+            "141",
             "H/S (Pirna)"
+          ],
+          "Regionalbus": [
+            "245",
+            "246"
           ]
         },
-        "total_lines": 2
+        "total_lines": 5
       }
     },
     {
@@ -82770,14 +83845,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "141",
+            "H/S (Pirna)"
+          ],
           "Regionalbus": [
             "246"
-          ],
-          "Stadtbus": [
-            "H/S (Pirna)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -82799,16 +83876,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -82830,16 +83908,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "142",
+            "N (Pirna)"
+          ],
           "Regionalbus": [
             "209",
             "216",
             "218"
-          ],
-          "Stadtbus": [
-            "N (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -82862,6 +83941,21 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "140",
+            "141",
+            "142",
+            "143",
+            "146",
+            "147",
+            "149",
+            "G/L (Pirna)",
+            "H/S (Pirna)",
+            "M (Pirna)",
+            "N (Pirna)",
+            "P (Pirna)",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "204",
             "209",
@@ -82879,21 +83973,14 @@
             "207a"
           ],
           "PlusBus": [
-            "219"
+            "219",
+            "237"
           ],
           "Ersatzverkehr": [
             "SEV S1"
-          ],
-          "Stadtbus": [
-            "G/L (Pirna)",
-            "H/S (Pirna)",
-            "M (Pirna)",
-            "N (Pirna)",
-            "P (Pirna)",
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 22
+        "total_lines": 30
       }
     },
     {
@@ -82921,9 +84008,12 @@
             "237",
             "238",
             "254"
+          ],
+          "PlusBus": [
+            "237"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -82945,17 +84035,18 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "Z (Pirna)"
+          ],
           "PlusBus": [
             "219"
           ],
           "Regionalbus": [
             "207a"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -82977,18 +84068,20 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "147",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "205",
             "207a"
           ],
           "PlusBus": [
             "219"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -83010,15 +84103,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "147",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "205",
             "207a"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -83040,18 +84135,21 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "147",
+            "149",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "205",
             "207a"
           ],
           "PlusBus": [
             "219"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 7
       }
     },
     {
@@ -83073,18 +84171,20 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "147",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "205",
             "207a"
           ],
           "PlusBus": [
             "219"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -83106,15 +84206,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "147",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "205",
             "207a"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -83136,15 +84238,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "147",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "205",
             "207a"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -83166,15 +84270,17 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146",
+            "147",
+            "Z (Pirna)"
+          ],
           "Regionalbus": [
             "205",
             "207a"
-          ],
-          "Stadtbus": [
-            "Z (Pirna)"
           ]
         },
-        "total_lines": 3
+        "total_lines": 5
       }
     },
     {
@@ -83259,9 +84365,12 @@
             "710",
             "774",
             "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -83989,6 +85098,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.133024,
+          50.940553
+        ]
+      },
+      "properties": {
+        "id": "de:14628:3658",
+        "numeric_id": "33003658",
+        "name": "Zum Boxt",
+        "city": "Porschdorf",
+        "name_with_city": "Porschdorf Zum Boxt",
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "254"
+          ]
+        },
+        "total_lines": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.998761,
           51.020202
         ]
@@ -84086,10 +85221,11 @@
         ],
         "lines": {
           "Regionalbus": [
-            "233"
+            "233",
+            "236"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -84584,11 +85720,15 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "G/L (Pirna)",
             "P (Pirna)"
+          ],
+          "Regionalbus": [
+            "234"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -84611,11 +85751,15 @@
         ],
         "lines": {
           "Stadtbus": [
+            "142",
             "G/L (Pirna)",
             "P (Pirna)"
+          ],
+          "Regionalbus": [
+            "234"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -85110,11 +86254,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -85136,11 +86283,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -86803,6 +87953,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.917769,
+          51.110014
+        ]
+      },
+      "properties": {
+        "id": "de:14625:6729",
+        "numeric_id": "33006729",
+        "name": "Güterbahnhofstraße",
+        "city": "Radeberg",
+        "name_with_city": "Radeberg Güterbahnhofstraße",
+        "operators": [
+          "RBO"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "28"
+          ],
+          "PlusBus": [
+            "521"
+          ],
+          "Regionalbus": [
+            "753"
+          ]
+        },
+        "total_lines": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.890919,
           51.113217
         ]
@@ -87971,6 +89153,32 @@
           ]
         },
         "total_lines": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.685761,
+          51.105637
+        ]
+      },
+      "properties": {
+        "id": "de:14627:4257",
+        "numeric_id": "33004257",
+        "name": "Grüne Straße",
+        "city": "Radebeul",
+        "name_with_city": "Radebeul Grüne Straße",
+        "operators": [
+          "VGM"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "475"
+          ]
+        },
+        "total_lines": 1
       }
     },
     {
@@ -89980,9 +91188,12 @@
           "Regionalbus": [
             "711",
             "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -90184,6 +91395,9 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "237"
+          ],
           "Regionalbus": [
             "237",
             "239",
@@ -90191,7 +91405,7 @@
             "P+R"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -90213,12 +91427,15 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "237"
+          ],
           "Regionalbus": [
             "237",
             "254"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -90241,10 +91458,11 @@
         ],
         "lines": {
           "Regionalbus": [
-            "237"
+            "237",
+            "254"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -90266,6 +91484,9 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "237"
+          ],
           "Regionalbus": [
             "237",
             "239",
@@ -90273,7 +91494,7 @@
             "P+R"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -90295,12 +91516,15 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "237"
+          ],
           "Regionalbus": [
             "237",
             "254"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -90344,9 +91568,12 @@
         "lines": {
           "PlusBus": [
             "260"
+          ],
+          "Regionalbus": [
+            "260"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -90404,13 +91631,14 @@
         "lines": {
           "Regionalbus": [
             "253",
-            "254"
+            "254",
+            "260"
           ],
           "PlusBus": [
             "260"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -90488,9 +91716,12 @@
         "lines": {
           "PlusBus": [
             "260"
+          ],
+          "Regionalbus": [
+            "260"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -92077,6 +93308,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.904367,
+          51.023383
+        ]
+      },
+      "properties": {
+        "id": "de:14612:3803",
+        "numeric_id": "33003803",
+        "name": "Niederdorf",
+        "city": "Reitzendorf(Dresden)",
+        "name_with_city": "Reitzendorf(Dresden) Niederdorf",
+        "operators": [
+          "Müller Busreisen"
+        ],
+        "lines": {
+          "Regionalbus": [
+            "228"
+          ],
+          "Stadtbus": [
+            "98C"
+          ]
+        },
+        "total_lines": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.609836,
           51.069174
         ]
@@ -92122,10 +93382,11 @@
         "lines": {
           "Regionalbus": [
             "232",
+            "233",
             "265"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -92502,11 +93763,14 @@
           "VGM"
         ],
         "lines": {
+          "Regionalbus": [
+            "432"
+          ],
           "Stadtbus": [
             "D (Riesa)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -92557,11 +93821,14 @@
           "VGM"
         ],
         "lines": {
+          "Regionalbus": [
+            "432"
+          ],
           "Stadtbus": [
             "D (Riesa)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -93419,12 +94686,15 @@
           "VGM"
         ],
         "lines": {
+          "Regionalbus": [
+            "432"
+          ],
           "Stadtbus": [
             "A1 (Riesa)",
             "D (Riesa)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -94848,9 +96118,12 @@
             "710",
             "774",
             "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -94877,9 +96150,12 @@
             "710",
             "774",
             "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -96248,6 +97524,7 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "89",
             "B (Heidenau)"
           ],
@@ -96255,7 +97532,7 @@
             "alita 89"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -97452,11 +98729,14 @@
           "Taktbus": [
             "534"
           ],
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -97958,9 +99238,12 @@
             "710",
             "774",
             "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -99201,9 +100484,12 @@
           "Regionalbus": [
             "711",
             "791"
+          ],
+          "Anruflinienbus": [
+            "791"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -99283,11 +100569,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Taktbus": [
             "267"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -99309,11 +100598,14 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157"
+          ],
           "Taktbus": [
             "267"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -99817,14 +101109,23 @@
           "RVSOE"
         ],
         "lines": {
-          "Regionalbus": [
-            "237",
-            "268",
-            "269"
+          "Stadtbus": [
+            "155",
+            "156",
+            "157",
+            "R (Sebnitz)",
+            "T (Sebnitz)"
           ],
           "PlusBus": [
+            "237",
             "260",
             "261"
+          ],
+          "Regionalbus": [
+            "237",
+            "260",
+            "268",
+            "269"
           ],
           "R-Bahn": [
             "RB71"
@@ -99835,13 +101136,9 @@
           ],
           "Ersatzverkehr": [
             "SEV U28"
-          ],
-          "Stadtbus": [
-            "R (Sebnitz)",
-            "T (Sebnitz)"
           ]
         },
-        "total_lines": 11
+        "total_lines": 16
       }
     },
     {
@@ -99865,9 +101162,12 @@
         "lines": {
           "Regionalbus": [
             "237"
+          ],
+          "PlusBus": [
+            "261"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -99889,9 +101189,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157",
+            "R (Sebnitz)",
+            "T (Sebnitz)"
+          ],
           "Regionalbus": [
+            "226",
             "236",
-            "237"
+            "237",
+            "260"
           ],
           "PlusBus": [
             "260",
@@ -99899,13 +101206,9 @@
           ],
           "Taktbus": [
             "267"
-          ],
-          "Stadtbus": [
-            "R (Sebnitz)",
-            "T (Sebnitz)"
           ]
         },
-        "total_lines": 7
+        "total_lines": 10
       }
     },
     {
@@ -99927,25 +101230,31 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "155",
+            "156",
+            "157",
+            "R (Sebnitz)",
+            "T (Sebnitz)"
+          ],
           "Regionalbus": [
+            "226",
             "236",
             "237",
+            "260",
             "268",
             "269"
           ],
           "PlusBus": [
+            "237",
             "260",
             "261"
           ],
           "Taktbus": [
             "267"
-          ],
-          "Stadtbus": [
-            "R (Sebnitz)",
-            "T (Sebnitz)"
           ]
         },
-        "total_lines": 9
+        "total_lines": 15
       }
     },
     {
@@ -99968,11 +101277,14 @@
         ],
         "lines": {
           "Stadtbus": [
+            "155",
+            "156",
+            "157",
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 5
       }
     },
     {
@@ -99995,11 +101307,12 @@
         ],
         "lines": {
           "Stadtbus": [
+            "157",
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -100021,15 +101334,16 @@
           "RVSOE"
         ],
         "lines": {
-          "PlusBus": [
-            "261"
-          ],
           "Stadtbus": [
+            "157",
             "R (Sebnitz)",
             "T (Sebnitz)"
+          ],
+          "PlusBus": [
+            "261"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -100052,10 +101366,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "156",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -100078,11 +101393,12 @@
         ],
         "lines": {
           "Stadtbus": [
+            "157",
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -100105,10 +101421,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "156",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -100130,21 +101447,24 @@
           "RVSOE"
         ],
         "lines": {
-          "Regionalbus": [
-            "237",
-            "268",
-            "269"
+          "Stadtbus": [
+            "157",
+            "R (Sebnitz)",
+            "T (Sebnitz)"
           ],
           "PlusBus": [
+            "237",
             "260",
             "261"
           ],
-          "Stadtbus": [
-            "R (Sebnitz)",
-            "T (Sebnitz)"
+          "Regionalbus": [
+            "237",
+            "260",
+            "268",
+            "269"
           ]
         },
-        "total_lines": 7
+        "total_lines": 10
       }
     },
     {
@@ -100168,9 +101488,12 @@
         "lines": {
           "PlusBus": [
             "260"
+          ],
+          "Regionalbus": [
+            "260"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -100192,12 +101515,15 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "261"
+          ],
           "Stadtbus": [
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -100215,9 +101541,20 @@
         "name": "Hertigswalder Straße",
         "city": "Sebnitz",
         "name_with_city": "Sebnitz Hertigswalder Straße",
-        "operators": [],
-        "lines": {},
-        "total_lines": 0
+        "operators": [
+          "RVSOE"
+        ],
+        "lines": {
+          "Stadtbus": [
+            "155",
+            "156",
+            "157"
+          ],
+          "PlusBus": [
+            "261"
+          ]
+        },
+        "total_lines": 4
       }
     },
     {
@@ -100239,16 +101576,22 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157",
+            "R (Sebnitz)",
+            "T (Sebnitz)"
+          ],
           "Regionalbus": [
+            "226",
             "236",
             "237"
           ],
-          "Stadtbus": [
-            "R (Sebnitz)",
-            "T (Sebnitz)"
+          "PlusBus": [
+            "237",
+            "261"
           ]
         },
-        "total_lines": 4
+        "total_lines": 8
       }
     },
     {
@@ -100271,10 +101614,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "156",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -100296,12 +101640,15 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "261"
+          ],
           "Stadtbus": [
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -100324,11 +101671,16 @@
         ],
         "lines": {
           "Stadtbus": [
+            "155",
+            "157",
             "R (Sebnitz)",
             "T (Sebnitz)"
+          ],
+          "PlusBus": [
+            "261"
           ]
         },
-        "total_lines": 2
+        "total_lines": 5
       }
     },
     {
@@ -100351,11 +101703,14 @@
         ],
         "lines": {
           "Stadtbus": [
+            "155",
+            "156",
+            "157",
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 5
       }
     },
     {
@@ -100378,11 +101733,14 @@
         ],
         "lines": {
           "Stadtbus": [
+            "155",
+            "156",
+            "157",
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 5
       }
     },
     {
@@ -100405,11 +101763,12 @@
         ],
         "lines": {
           "Stadtbus": [
+            "157",
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -100431,20 +101790,25 @@
           "RVSOE"
         ],
         "lines": {
-          "Regionalbus": [
-            "237",
-            "269"
+          "Stadtbus": [
+            "155",
+            "156",
+            "157",
+            "R (Sebnitz)",
+            "T (Sebnitz)"
           ],
           "PlusBus": [
+            "237",
             "260",
             "261"
           ],
-          "Stadtbus": [
-            "R (Sebnitz)",
-            "T (Sebnitz)"
+          "Regionalbus": [
+            "237",
+            "260",
+            "269"
           ]
         },
-        "total_lines": 6
+        "total_lines": 11
       }
     },
     {
@@ -100466,9 +101830,16 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157",
+            "R (Sebnitz)",
+            "T (Sebnitz)"
+          ],
           "Regionalbus": [
+            "226",
             "236",
             "237",
+            "260",
             "268",
             "269"
           ],
@@ -100478,13 +101849,9 @@
           ],
           "Taktbus": [
             "267"
-          ],
-          "Stadtbus": [
-            "R (Sebnitz)",
-            "T (Sebnitz)"
           ]
         },
-        "total_lines": 9
+        "total_lines": 12
       }
     },
     {
@@ -100506,21 +101873,24 @@
           "RVSOE"
         ],
         "lines": {
-          "Regionalbus": [
-            "237"
+          "Stadtbus": [
+            "157",
+            "T (Sebnitz)"
           ],
           "PlusBus": [
+            "237",
             "260",
             "261"
           ],
+          "Regionalbus": [
+            "237",
+            "260"
+          ],
           "Taktbus": [
             "267"
-          ],
-          "Stadtbus": [
-            "T (Sebnitz)"
           ]
         },
-        "total_lines": 5
+        "total_lines": 8
       }
     },
     {
@@ -100542,12 +101912,15 @@
           "RVSOE"
         ],
         "lines": {
+          "PlusBus": [
+            "261"
+          ],
           "Stadtbus": [
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -100569,14 +101942,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "157",
+            "T (Sebnitz)"
+          ],
           "Taktbus": [
             "267"
-          ],
-          "Stadtbus": [
-            "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -100599,11 +101973,12 @@
         ],
         "lines": {
           "Stadtbus": [
+            "157",
             "R (Sebnitz)",
             "T (Sebnitz)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -101608,9 +102983,12 @@
             "711",
             "774",
             "789"
+          ],
+          "Anruflinienbus": [
+            "789"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -102231,12 +103609,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "238",
             "239"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -102342,12 +103723,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "238",
             "239"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -102369,12 +103753,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "238",
             "239"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -102396,12 +103783,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "238",
             "239"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -102423,12 +103813,15 @@
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "146"
+          ],
           "Regionalbus": [
             "238",
             "239"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -103401,6 +104794,7 @@
         "lines": {
           "Regionalbus": [
             "232",
+            "233",
             "234",
             "265"
           ],
@@ -103408,7 +104802,7 @@
             "261"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -103432,6 +104826,7 @@
         "lines": {
           "Regionalbus": [
             "232",
+            "233",
             "234",
             "265"
           ],
@@ -103439,7 +104834,7 @@
             "261"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -104466,12 +105861,13 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "232",
             "233",
             "236"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -104494,12 +105890,13 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "232",
             "233",
             "236"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -104768,10 +106165,11 @@
         ],
         "lines": {
           "Stadtbus": [
+            "149",
             "B (Heidenau)"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -105093,6 +106491,35 @@
           ]
         },
         "total_lines": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.473004,
+          51.097413
+        ]
+      },
+      "properties": {
+        "id": "de:14627:4753",
+        "numeric_id": "33004753",
+        "name": "Kita",
+        "city": "Taubenheim b Meißen",
+        "name_with_city": "Taubenheim b Meißen Kita",
+        "operators": [
+          "VGM"
+        ],
+        "lines": {
+          "Anruflinienbus": [
+            "414"
+          ],
+          "Regionalbus": [
+            "414"
+          ]
+        },
+        "total_lines": 2
       }
     },
     {
@@ -105583,11 +107010,14 @@
           "PlusBus": [
             "530"
           ],
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -105609,11 +107039,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -105974,11 +107407,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -106334,15 +107770,19 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235",
             "236",
+            "237"
+          ],
+          "PlusBus": [
             "237"
           ],
           "Ersatzverkehr": [
             "SEV U28"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -106389,10 +107829,11 @@
         ],
         "lines": {
           "Regionalbus": [
+            "226",
             "235"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -107056,9 +108497,12 @@
         "lines": {
           "Stadtbus": [
             "28"
+          ],
+          "Regionalbus": [
+            "761"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -109574,11 +111018,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -109600,11 +111047,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -109812,11 +111262,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -110242,6 +111695,9 @@
             "530",
             "535"
           ],
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ],
@@ -110249,7 +111705,7 @@
             "22 (Kamenz)"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -110274,11 +111730,14 @@
           "PlusBus": [
             "530"
           ],
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -110352,11 +111811,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -111345,11 +112807,14 @@
           "RBO"
         ],
         "lines": {
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -112646,13 +114111,14 @@
         ],
         "lines": {
           "Regionalbus": [
+            "782",
             "794"
           ],
           "Stadtbus": [
             "4 (Hoyerswerda)"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -112812,10 +114278,11 @@
         ],
         "lines": {
           "Regionalbus": [
-            "237"
+            "237",
+            "254"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -113356,11 +114823,14 @@
           "Taktbus": [
             "534"
           ],
+          "Anruflinienbus": [
+            "789"
+          ],
           "Regionalbus": [
             "789"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
