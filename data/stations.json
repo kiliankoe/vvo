@@ -22873,10 +22873,11 @@
           "89"
         ],
         "Anruflinientaxi": [
+          "alita 65",
           "alita 89"
         ]
       },
-      "total_lines": 2
+      "total_lines": 3
     },
     {
       "id": "de:14612:824",
@@ -61446,10 +61447,11 @@
       ],
       "lines": {
         "Regionalbus": [
-          "414"
+          "414",
+          "Sv256"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14627:4756",
@@ -64900,10 +64902,11 @@
       ],
       "lines": {
         "Regionalbus": [
-          "475"
+          "475",
+          "Sv280"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14627:4252",
@@ -77417,10 +77420,12 @@
           "414"
         ],
         "Regionalbus": [
-          "414"
+          "414",
+          "Sv256",
+          "Sv290"
         ]
       },
-      "total_lines": 2
+      "total_lines": 4
     },
     {
       "id": "de:14627:4765",
@@ -77755,10 +77760,11 @@
       ],
       "lines": {
         "Regionalbus": [
-          "455"
+          "455",
+          "456"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14625:6246",
@@ -78454,10 +78460,11 @@
         ],
         "Regionalbus": [
           "428",
-          "Sv256"
+          "Sv256",
+          "Sv290"
         ]
       },
-      "total_lines": 3
+      "total_lines": 4
     },
     {
       "id": "de:14625:6751",
