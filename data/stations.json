@@ -170,12 +170,16 @@
           "374",
           "SEV RB 72"
         ],
+        "R-Bahn": [
+          "RB72",
+          "RE19"
+        ],
         "Zug": [
           "RB72",
           "RE19"
         ]
       },
-      "total_lines": 10
+      "total_lines": 12
     },
     {
       "id": "de:14628:1796",
@@ -582,6 +586,12 @@
         "Regionalbus": [
           "755"
         ],
+        "R-Bahn": [
+          "RB60",
+          "RB61",
+          "RE1",
+          "RE2"
+        ],
         "Zug": [
           "RB60",
           "RB61",
@@ -592,7 +602,7 @@
           "S8"
         ]
       },
-      "total_lines": 6
+      "total_lines": 10
     },
     {
       "id": "de:14625:6771",
@@ -1242,6 +1252,10 @@
         "Fähre": [
           "F 5"
         ],
+        "R-Bahn": [
+          "RE20",
+          "RE50"
+        ],
         "Zug": [
           "RE20",
           "RE50",
@@ -1255,7 +1269,7 @@
           "SEV U28"
         ]
       },
-      "total_lines": 16
+      "total_lines": 18
     },
     {
       "id": "de:14628:3627",
@@ -3474,6 +3488,12 @@
           "748",
           "750"
         ],
+        "R-Bahn": [
+          "RB60",
+          "RB61",
+          "RE1",
+          "RE2"
+        ],
         "Zug": [
           "RB60",
           "RB61",
@@ -3487,7 +3507,7 @@
           "SEV RE2"
         ]
       },
-      "total_lines": 22
+      "total_lines": 26
     },
     {
       "id": "de:14625:7034",
@@ -4394,9 +4414,9 @@
     {
       "id": "de:14625:6448",
       "numeric_id": "33006448",
-      "name": "S 105",
+      "name": "Boderitz",
       "city": "Boderitz (Kr BZ)",
-      "name_with_city": "Boderitz (Kr BZ) S 105",
+      "name_with_city": "Boderitz (Kr BZ) Boderitz",
       "longitude": 14.117294,
       "latitude": 51.226229,
       "operators": [
@@ -5742,11 +5762,14 @@
         "Regionalbus": [
           "201"
         ],
+        "R-Bahn": [
+          "RB72"
+        ],
         "Zug": [
           "RB72"
         ]
       },
-      "total_lines": 2
+      "total_lines": 3
     },
     {
       "id": "de:14628:3148",
@@ -5917,11 +5940,14 @@
           "369",
           "SEV RB 72"
         ],
+        "R-Bahn": [
+          "RB72"
+        ],
         "Zug": [
           "RB72"
         ]
       },
-      "total_lines": 4
+      "total_lines": 5
     },
     {
       "id": "de:14628:1865",
@@ -5940,11 +5966,14 @@
           "368",
           "SEV RB 72"
         ],
+        "R-Bahn": [
+          "RB72"
+        ],
         "Zug": [
           "RB72"
         ]
       },
-      "total_lines": 3
+      "total_lines": 4
     },
     {
       "id": "de:14628:1868",
@@ -7175,6 +7204,11 @@
           "RE18",
           "RE50"
         ],
+        "R-Bahn": [
+          "RE15",
+          "RE18",
+          "RE50"
+        ],
         "S-Bahn": [
           "S1",
           "S6"
@@ -7186,7 +7220,7 @@
           "SEV S1"
         ]
       },
-      "total_lines": 16
+      "total_lines": 19
     },
     {
       "id": "de:14627:4171",
@@ -9629,9 +9663,9 @@
     {
       "id": "de:14625:6437",
       "numeric_id": "33006437",
-      "name": "Am Schwarzenberg",
+      "name": "Dobrig",
       "city": "Dobrig",
-      "name_with_city": "Dobrig Am Schwarzenberg",
+      "name_with_city": "Dobrig Dobrig",
       "longitude": 14.115138,
       "latitude": 51.213283,
       "operators": [
@@ -9856,6 +9890,9 @@
           "372",
           "SEV RB 72"
         ],
+        "R-Bahn": [
+          "RB72"
+        ],
         "Zug": [
           "RB72"
         ],
@@ -9863,7 +9900,7 @@
           "B (Heidenau)"
         ]
       },
-      "total_lines": 6
+      "total_lines": 7
     },
     {
       "id": "de:14628:3108",
@@ -11942,6 +11979,13 @@
         "Regionalbus": [
           "769"
         ],
+        "R-Bahn": [
+          "RB33",
+          "RB60",
+          "RB61",
+          "RE1",
+          "RE2"
+        ],
         "Zug": [
           "RB33",
           "RB60",
@@ -11962,7 +12006,7 @@
           "SEV S8"
         ]
       },
-      "total_lines": 18
+      "total_lines": 23
     },
     {
       "id": "de:14612:1",
@@ -12004,10 +12048,18 @@
           "RB60",
           "RB61",
           "RE1",
-          "RE15",
           "RE18",
           "RE2",
           "RE3",
+          "RE50"
+        ],
+        "R-Bahn": [
+          "RB60",
+          "RB61",
+          "RE1",
+          "RE15",
+          "RE18",
+          "RE2",
           "RE50"
         ],
         "S-Bahn": [
@@ -12023,7 +12075,7 @@
           "SEV S2"
         ]
       },
-      "total_lines": 32
+      "total_lines": 38
     },
     {
       "id": "de:14612:16",
@@ -12078,6 +12130,17 @@
           "RE3",
           "RE50"
         ],
+        "R-Bahn": [
+          "RB33",
+          "RB60",
+          "RB61",
+          "RE1",
+          "RE15",
+          "RE17",
+          "RE18",
+          "RE2",
+          "RE50"
+        ],
         "S-Bahn": [
           "S1",
           "S2",
@@ -12095,7 +12158,7 @@
           "SEV S8"
         ]
       },
-      "total_lines": 33
+      "total_lines": 42
     },
     {
       "id": "de:14612:198",
@@ -15821,7 +15884,7 @@
         "Bus": [
           "400"
         ],
-        "Zug": [
+        "R-Bahn": [
           "RB30",
           "RB60",
           "RB61",
@@ -15829,6 +15892,17 @@
           "RE15",
           "RE17",
           "RE18",
+          "RE19",
+          "RE2",
+          "RE20",
+          "RE3",
+          "RE50"
+        ],
+        "Zug": [
+          "RB30",
+          "RB60",
+          "RB61",
+          "RE1",
           "RE19",
           "RE2",
           "RE20",
@@ -15850,7 +15924,7 @@
           "SEV RE2"
         ]
       },
-      "total_lines": 39
+      "total_lines": 48
     },
     {
       "id": "de:14612:36",
@@ -17249,27 +17323,6 @@
       "total_lines": 1
     },
     {
-      "id": "de:14612:924",
-      "numeric_id": "33000924",
-      "name": "Kalmusring",
-      "city": "Dresden",
-      "name_with_city": "Dresden Kalmusring",
-      "longitude": 13.829555,
-      "latitude": 50.988858,
-      "operators": [
-        "DVB"
-      ],
-      "lines": {
-        "Stadtbus": [
-          "65"
-        ],
-        "Anruflinientaxi": [
-          "alita 65"
-        ]
-      },
-      "total_lines": 2
-    },
-    {
       "id": "de:14612:685",
       "numeric_id": "33000685",
       "name": "Kapellenweg",
@@ -17975,6 +18028,27 @@
         ]
       },
       "total_lines": 4
+    },
+    {
+      "id": "de:14612:924",
+      "numeric_id": "33000924",
+      "name": "Krebser Straße Nord",
+      "city": "Dresden",
+      "name_with_city": "Dresden Krebser Straße Nord",
+      "longitude": 13.829555,
+      "latitude": 50.988858,
+      "operators": [
+        "DVB"
+      ],
+      "lines": {
+        "Stadtbus": [
+          "65"
+        ],
+        "Anruflinientaxi": [
+          "alita 65"
+        ]
+      },
+      "total_lines": 2
     },
     {
       "id": "de:14612:53",
@@ -21677,6 +21751,9 @@
         "Regionalbus": [
           "386"
         ],
+        "R-Bahn": [
+          "RE19"
+        ],
         "Zug": [
           "RE19",
           "RE20"
@@ -21689,7 +21766,7 @@
           "SEV S1"
         ]
       },
-      "total_lines": 15
+      "total_lines": 16
     },
     {
       "id": "de:14612:662",
@@ -21739,6 +21816,9 @@
           "89",
           "EV 6"
         ],
+        "R-Bahn": [
+          "RE19"
+        ],
         "Zug": [
           "RE19",
           "RE20"
@@ -21756,7 +21836,7 @@
           "alita 89"
         ]
       },
-      "total_lines": 13
+      "total_lines": 14
     },
     {
       "id": "de:14612:593",
@@ -21808,6 +21888,9 @@
           "63",
           "85"
         ],
+        "R-Bahn": [
+          "RB30"
+        ],
         "Zug": [
           "RB30",
           "RE3"
@@ -21821,7 +21904,7 @@
           "SEV S3"
         ]
       },
-      "total_lines": 9
+      "total_lines": 10
     },
     {
       "id": "de:14612:907",
@@ -21841,6 +21924,9 @@
           "65",
           "87"
         ],
+        "R-Bahn": [
+          "RE19"
+        ],
         "Zug": [
           "RE19",
           "RE20"
@@ -21853,7 +21939,7 @@
           "SEV S1"
         ]
       },
-      "total_lines": 8
+      "total_lines": 9
     },
     {
       "id": "de:14612:622",
@@ -21960,6 +22046,12 @@
           "EV 7",
           "EV 8"
         ],
+        "R-Bahn": [
+          "RB33",
+          "RB60",
+          "RB61",
+          "RE1"
+        ],
         "Zug": [
           "RB33",
           "RB60",
@@ -21979,7 +22071,7 @@
           "SEV S8"
         ]
       },
-      "total_lines": 16
+      "total_lines": 20
     },
     {
       "id": "de:14612:757",
@@ -22005,6 +22097,9 @@
           "68",
           "85"
         ],
+        "R-Bahn": [
+          "RE19"
+        ],
         "Zug": [
           "RE19",
           "RE20"
@@ -22017,7 +22112,7 @@
           "SEV S1"
         ]
       },
-      "total_lines": 12
+      "total_lines": 13
     },
     {
       "id": "de:14612:910",
@@ -22031,6 +22126,9 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RE19"
+        ],
         "Zug": [
           "RE19"
         ],
@@ -22039,7 +22137,7 @@
           "S2"
         ]
       },
-      "total_lines": 3
+      "total_lines": 4
     },
     {
       "id": "de:14612:711",
@@ -25419,11 +25517,14 @@
           "234",
           "236"
         ],
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71"
         ]
       },
-      "total_lines": 4
+      "total_lines": 5
     },
     {
       "id": "de:14628:3751",
@@ -27911,6 +28012,9 @@
         "PlusBus": [
           "348"
         ],
+        "R-Bahn": [
+          "RB30"
+        ],
         "Zug": [
           "RB30",
           "RE3"
@@ -27924,7 +28028,7 @@
           "SEV S3"
         ]
       },
-      "total_lines": 13
+      "total_lines": 14
     },
     {
       "id": "de:14628:1102",
@@ -27945,6 +28049,9 @@
           "161",
           "164"
         ],
+        "R-Bahn": [
+          "RB30"
+        ],
         "Zug": [
           "RB30",
           "RE3"
@@ -27958,7 +28065,7 @@
           "SEV S3"
         ]
       },
-      "total_lines": 9
+      "total_lines": 10
     },
     {
       "id": "de:14628:1162",
@@ -27992,6 +28099,9 @@
           "363",
           "376"
         ],
+        "R-Bahn": [
+          "RB30"
+        ],
         "Zug": [
           "RB30",
           "RE3"
@@ -28005,7 +28115,7 @@
           "SEV S3"
         ]
       },
-      "total_lines": 18
+      "total_lines": 19
     },
     {
       "id": "de:14628:1176",
@@ -28026,6 +28136,9 @@
           "345",
           "363"
         ],
+        "R-Bahn": [
+          "RB30"
+        ],
         "Zug": [
           "RB30",
           "RE3"
@@ -28039,7 +28152,7 @@
           "SEV S3"
         ]
       },
-      "total_lines": 9
+      "total_lines": 10
     },
     {
       "id": "de:14628:1143",
@@ -28295,11 +28408,10 @@
       ],
       "lines": {
         "Stadtbus": [
-          "161",
           "162"
         ]
       },
-      "total_lines": 2
+      "total_lines": 1
     },
     {
       "id": "de:14628:1178",
@@ -28631,13 +28743,13 @@
       "total_lines": 3
     },
     {
-      "id": "de:14625:6979",
-      "numeric_id": "33006979",
-      "name": "Ort",
+      "id": "de:14625:6996",
+      "numeric_id": "33006996",
+      "name": "Friedersdorf b Lohsa",
       "city": "Friedersdorf b HY",
-      "name_with_city": "Friedersdorf b HY Ort",
-      "longitude": 14.393661,
-      "latitude": 51.360789,
+      "name_with_city": "Friedersdorf b HY Friedersdorf b Lohsa",
+      "longitude": 14.38757,
+      "latitude": 51.361445,
       "operators": [
         "RBO"
       ],
@@ -28651,13 +28763,13 @@
       "total_lines": 3
     },
     {
-      "id": "de:14625:6996",
-      "numeric_id": "33006996",
-      "name": "Steinitzer Straße",
+      "id": "de:14625:6979",
+      "numeric_id": "33006979",
+      "name": "Ort",
       "city": "Friedersdorf b HY",
-      "name_with_city": "Friedersdorf b HY Steinitzer Straße",
-      "longitude": 14.38757,
-      "latitude": 51.361445,
+      "name_with_city": "Friedersdorf b HY Ort",
+      "longitude": 14.393661,
+      "latitude": 51.360789,
       "operators": [
         "RBO"
       ],
@@ -29385,12 +29497,16 @@
           "385",
           "SEV RB 72"
         ],
+        "R-Bahn": [
+          "RB72",
+          "RE19"
+        ],
         "Zug": [
           "RB72",
           "RE19"
         ]
       },
-      "total_lines": 6
+      "total_lines": 8
     },
     {
       "id": "de:14628:1803",
@@ -29409,12 +29525,16 @@
           "385",
           "SEV RB 72"
         ],
+        "R-Bahn": [
+          "RB72",
+          "RE19"
+        ],
         "Zug": [
           "RB72",
           "RE19"
         ]
       },
-      "total_lines": 4
+      "total_lines": 6
     },
     {
       "id": "de:14628:1799",
@@ -29866,12 +29986,16 @@
         "PlusBus": [
           "388"
         ],
+        "R-Bahn": [
+          "RB72",
+          "RE19"
+        ],
         "Zug": [
           "RB72",
           "RE19"
         ]
       },
-      "total_lines": 11
+      "total_lines": 13
     },
     {
       "id": "de:14628:1945",
@@ -30026,6 +30150,9 @@
         "Regionalbus": [
           "450"
         ],
+        "R-Bahn": [
+          "RE50"
+        ],
         "Zug": [
           "RE50"
         ],
@@ -30033,7 +30160,7 @@
           "SEV RE50"
         ]
       },
-      "total_lines": 3
+      "total_lines": 4
     },
     {
       "id": "de:14627:5752",
@@ -31081,9 +31208,9 @@
     {
       "id": "de:14625:6967",
       "numeric_id": "33006967",
-      "name": "Hauptstraße",
+      "name": "Cafe",
       "city": "Groß Särchen",
-      "name_with_city": "Groß Särchen Hauptstraße",
+      "name_with_city": "Groß Särchen Cafe",
       "longitude": 14.310207,
       "latitude": 51.365439,
       "operators": [
@@ -31548,6 +31675,10 @@
           "RE15",
           "RE18"
         ],
+        "R-Bahn": [
+          "RE15",
+          "RE18"
+        ],
         "S-Bahn": [
           "S6"
         ],
@@ -31559,7 +31690,7 @@
           "A (Großenhain)"
         ]
       },
-      "total_lines": 23
+      "total_lines": 25
     },
     {
       "id": "de:14627:5015",
@@ -33473,11 +33604,14 @@
         "Mitteldeutsche Regiobahn"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB45"
+        ],
         "Zug": [
           "RB45"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14627:5800",
@@ -34848,6 +34982,10 @@
           "372",
           "SEV RB 72"
         ],
+        "R-Bahn": [
+          "RB72",
+          "RE19"
+        ],
         "Zug": [
           "RB72",
           "RE19",
@@ -34861,7 +34999,7 @@
           "SEV S1"
         ]
       },
-      "total_lines": 17
+      "total_lines": 19
     },
     {
       "id": "de:14628:3064",
@@ -35734,11 +35872,14 @@
           "234",
           "265"
         ],
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71"
         ]
       },
-      "total_lines": 3
+      "total_lines": 4
     },
     {
       "id": "de:14628:3849",
@@ -35987,6 +36128,9 @@
           "760",
           "769"
         ],
+        "R-Bahn": [
+          "RB33"
+        ],
         "Zug": [
           "RB33"
         ],
@@ -35994,7 +36138,7 @@
           "SEV RB33"
         ]
       },
-      "total_lines": 4
+      "total_lines": 5
     },
     {
       "id": "de:14625:6622",
@@ -36168,9 +36312,9 @@
     {
       "id": "de:14625:6999",
       "numeric_id": "33006999",
-      "name": "Hermsdorf (Spree) bei Lohsa",
+      "name": "Königswarthaer Straße",
       "city": "Hermsdorf/Spree",
-      "name_with_city": "Hermsdorf/Spree Hermsdorf (Spree) bei Lohsa",
+      "name_with_city": "Hermsdorf/Spree Königswarthaer Straße",
       "longitude": 14.407675,
       "latitude": 51.32546,
       "operators": [
@@ -37268,6 +37412,11 @@
           "3 (Hoyerswerda)",
           "5 (Hoyerswerda)"
         ],
+        "R-Bahn": [
+          "RB64",
+          "RE11",
+          "RE15"
+        ],
         "Zug": [
           "RB64",
           "RE11",
@@ -37279,7 +37428,7 @@
           "SEV RE15"
         ]
       },
-      "total_lines": 22
+      "total_lines": 25
     },
     {
       "id": "de:14625:8051",
@@ -37670,6 +37819,9 @@
         "Stadtbus": [
           "4 (Hoyerswerda)"
         ],
+        "R-Bahn": [
+          "RB64"
+        ],
         "Zug": [
           "RB64"
         ],
@@ -37677,7 +37829,7 @@
           "SEV RB64"
         ]
       },
-      "total_lines": 3
+      "total_lines": 4
     },
     {
       "id": "de:14625:8052",
@@ -38777,6 +38929,9 @@
           "375",
           "382"
         ],
+        "R-Bahn": [
+          "RB30"
+        ],
         "Zug": [
           "RB30"
         ],
@@ -38784,7 +38939,7 @@
           "S3"
         ]
       },
-      "total_lines": 5
+      "total_lines": 6
     },
     {
       "id": "de:14628:1637",
@@ -41703,6 +41858,9 @@
           "363",
           "379"
         ],
+        "R-Bahn": [
+          "RB30"
+        ],
         "Zug": [
           "RB30",
           "RE3"
@@ -41716,7 +41874,7 @@
           "SEV S3"
         ]
       },
-      "total_lines": 9
+      "total_lines": 10
     },
     {
       "id": "de:14628:1246",
@@ -42723,6 +42881,9 @@
           "RE50",
           "U28"
         ],
+        "R-Bahn": [
+          "RE50"
+        ],
         "S-Bahn": [
           "S1"
         ],
@@ -42730,7 +42891,7 @@
           "SEV S1"
         ]
       },
-      "total_lines": 8
+      "total_lines": 9
     },
     {
       "id": "de:14628:3614",
@@ -42888,11 +43049,14 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14628:3911",
@@ -43257,6 +43421,9 @@
           "762",
           "766"
         ],
+        "R-Bahn": [
+          "RB33"
+        ],
         "Zug": [
           "RB33"
         ],
@@ -43264,7 +43431,7 @@
           "SEV RB33"
         ]
       },
-      "total_lines": 9
+      "total_lines": 10
     },
     {
       "id": "de:14625:6107",
@@ -43497,6 +43664,9 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RE50"
+        ],
         "Zug": [
           "RE50"
         ],
@@ -43504,7 +43674,7 @@
           "S1"
         ]
       },
-      "total_lines": 2
+      "total_lines": 3
     },
     {
       "id": "de:14628:3503",
@@ -43681,9 +43851,9 @@
     {
       "id": "de:14625:7732",
       "numeric_id": "33007732",
-      "name": "Bahnhofstraße",
+      "name": "Bahnhof",
       "city": "Königswartha",
-      "name_with_city": "Königswartha Bahnhofstraße",
+      "name_with_city": "Königswartha Bahnhof",
       "longitude": 14.321131,
       "latitude": 51.310099,
       "operators": [
@@ -43872,11 +44042,14 @@
           "202",
           "SEV RB 72"
         ],
+        "R-Bahn": [
+          "RB72"
+        ],
         "Zug": [
           "RB72"
         ]
       },
-      "total_lines": 4
+      "total_lines": 5
     },
     {
       "id": "de:14628:3115",
@@ -43957,6 +44130,10 @@
           "455",
           "456"
         ],
+        "R-Bahn": [
+          "RE15",
+          "RE18"
+        ],
         "Zug": [
           "RE15",
           "RE18"
@@ -43965,7 +44142,7 @@
           "SEV RE15"
         ]
       },
-      "total_lines": 5
+      "total_lines": 7
     },
     {
       "id": "de:14627:5442",
@@ -44237,6 +44414,11 @@
         "Stadtbus": [
           "78"
         ],
+        "R-Bahn": [
+          "RB60",
+          "RB61",
+          "RE1"
+        ],
         "Zug": [
           "RB60",
           "RB61",
@@ -44246,7 +44428,7 @@
           "S8"
         ]
       },
-      "total_lines": 5
+      "total_lines": 8
     },
     {
       "id": "de:14612:6683",
@@ -44637,11 +44819,14 @@
         "PlusBus": [
           "261"
         ],
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71"
         ]
       },
-      "total_lines": 4
+      "total_lines": 5
     },
     {
       "id": "de:14628:3813",
@@ -44690,11 +44875,14 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14628:3827",
@@ -44959,12 +45147,16 @@
           "385",
           "SEV RB 72"
         ],
+        "R-Bahn": [
+          "RB72",
+          "RE19"
+        ],
         "Zug": [
           "RB72",
           "RE19"
         ]
       },
-      "total_lines": 5
+      "total_lines": 7
     },
     {
       "id": "de:14628:1872",
@@ -45085,6 +45277,10 @@
           "778",
           "784"
         ],
+        "R-Bahn": [
+          "RE11",
+          "RE15"
+        ],
         "Zug": [
           "RE11",
           "RE15"
@@ -45094,7 +45290,7 @@
           "SEV RE15"
         ]
       },
-      "total_lines": 8
+      "total_lines": 10
     },
     {
       "id": "de:14625:6818",
@@ -45448,6 +45644,9 @@
         "Regionalbus": [
           "756"
         ],
+        "R-Bahn": [
+          "RB33"
+        ],
         "Zug": [
           "RB33"
         ],
@@ -45455,7 +45654,7 @@
           "SEV RB33"
         ]
       },
-      "total_lines": 4
+      "total_lines": 5
     },
     {
       "id": "de:14625:6097",
@@ -46954,9 +47153,9 @@
     {
       "id": "de:14625:8415",
       "numeric_id": "33008415",
-      "name": "Lindenstraße",
+      "name": "Denkmal",
       "city": "Lippen (Kr BZ)",
-      "name_with_city": "Lippen (Kr BZ) Lindenstraße",
+      "name_with_city": "Lippen (Kr BZ) Denkmal",
       "longitude": 14.465571,
       "latitude": 51.376335,
       "operators": [
@@ -47039,11 +47238,14 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14628:3733",
@@ -47224,11 +47426,14 @@
           "776",
           "785"
         ],
+        "R-Bahn": [
+          "RB64"
+        ],
         "Zug": [
           "RB64"
         ]
       },
-      "total_lines": 4
+      "total_lines": 5
     },
     {
       "id": "de:14625:6988",
@@ -52779,11 +52984,14 @@
           "202",
           "372"
         ],
+        "R-Bahn": [
+          "RB72"
+        ],
         "Zug": [
           "RB72"
         ]
       },
-      "total_lines": 4
+      "total_lines": 5
     },
     {
       "id": "de:14628:3142",
@@ -53444,9 +53652,9 @@
     {
       "id": "de:14625:7740",
       "numeric_id": "33007740",
-      "name": "Ortsmitte",
+      "name": "Neudorf b Königswartha",
       "city": "Neudorf (Königsw.)",
-      "name_with_city": "Neudorf (Königsw.) Ortsmitte",
+      "name_with_city": "Neudorf (Königsw.) Neudorf b Königswartha",
       "longitude": 14.350982,
       "latitude": 51.306976,
       "operators": [
@@ -53890,6 +54098,9 @@
           "264",
           "267"
         ],
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71"
         ],
@@ -53898,7 +54109,7 @@
           "SEV U28"
         ]
       },
-      "total_lines": 10
+      "total_lines": 11
     },
     {
       "id": "de:14628:3893",
@@ -54648,6 +54859,9 @@
           "RE18",
           "RE50"
         ],
+        "R-Bahn": [
+          "RE50"
+        ],
         "S-Bahn": [
           "S6"
         ],
@@ -54657,7 +54871,7 @@
           "SEV RE50"
         ]
       },
-      "total_lines": 11
+      "total_lines": 12
     },
     {
       "id": "de:14627:4122",
@@ -55175,6 +55389,27 @@
       "total_lines": 2
     },
     {
+      "id": "de:14625:7715",
+      "numeric_id": "33007715",
+      "name": "Abzw Niesendorf",
+      "city": "Niesendorf",
+      "name_with_city": "Niesendorf Abzw Niesendorf",
+      "longitude": 14.315489,
+      "latitude": 51.300889,
+      "operators": [
+        "RBO"
+      ],
+      "lines": {
+        "Anruflinienbus": [
+          "791"
+        ],
+        "Regionalbus": [
+          "791"
+        ]
+      },
+      "total_lines": 2
+    },
+    {
       "id": "de:14625:7716",
       "numeric_id": "33007716",
       "name": "Niesendorf",
@@ -55198,27 +55433,6 @@
         ]
       },
       "total_lines": 3
-    },
-    {
-      "id": "de:14625:7715",
-      "numeric_id": "33007715",
-      "name": "S 101",
-      "city": "Niesendorf",
-      "name_with_city": "Niesendorf S 101",
-      "longitude": 14.315489,
-      "latitude": 51.300889,
-      "operators": [
-        "RBO"
-      ],
-      "lines": {
-        "Anruflinienbus": [
-          "791"
-        ],
-        "Regionalbus": [
-          "791"
-        ]
-      },
-      "total_lines": 2
     },
     {
       "id": "de:14627:5888",
@@ -55890,6 +56104,9 @@
           "450",
           "451"
         ],
+        "R-Bahn": [
+          "RE50"
+        ],
         "Zug": [
           "RE50"
         ],
@@ -55897,7 +56114,7 @@
           "SEV RE50"
         ]
       },
-      "total_lines": 7
+      "total_lines": 8
     },
     {
       "id": "de:14627:5703",
@@ -57749,6 +57966,9 @@
           "761",
           "769"
         ],
+        "R-Bahn": [
+          "RB33"
+        ],
         "Zug": [
           "RB33"
         ],
@@ -57756,7 +57976,7 @@
           "SEV RB33"
         ]
       },
-      "total_lines": 6
+      "total_lines": 7
     },
     {
       "id": "de:14625:6614",
@@ -57828,6 +58048,9 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB33"
+        ],
         "Zug": [
           "RB33"
         ],
@@ -57835,7 +58058,7 @@
           "SEV RB33"
         ]
       },
-      "total_lines": 2
+      "total_lines": 3
     },
     {
       "id": "de:14625:6603",
@@ -57931,11 +58154,14 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB33"
+        ],
         "Zug": [
           "RB33"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14625:6628",
@@ -59295,6 +59521,10 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB71",
+          "RE50"
+        ],
         "Zug": [
           "RB71",
           "RE20",
@@ -59305,7 +59535,7 @@
           "S2"
         ]
       },
-      "total_lines": 5
+      "total_lines": 7
     },
     {
       "id": "de:14628:3383",
@@ -60112,11 +60342,14 @@
         "Regionalbus": [
           "238"
         ],
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71"
         ]
       },
-      "total_lines": 2
+      "total_lines": 3
     },
     {
       "id": "de:14628:3465",
@@ -60130,11 +60363,14 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14628:3441",
@@ -60530,14 +60766,13 @@
           "237",
           "241",
           "245",
-          "246",
           "207a"
         ],
         "Stadtbus": [
           "Z (Pirna)"
         ]
       },
-      "total_lines": 11
+      "total_lines": 10
     },
     {
       "id": "de:14628:3382",
@@ -62470,6 +62705,11 @@
           "RE18",
           "RE50"
         ],
+        "R-Bahn": [
+          "RE15",
+          "RE18",
+          "RE50"
+        ],
         "S-Bahn": [
           "S6"
         ],
@@ -62479,7 +62719,7 @@
           "SEV RE50"
         ]
       },
-      "total_lines": 12
+      "total_lines": 15
     },
     {
       "id": "de:14627:5102",
@@ -63596,6 +63836,12 @@
           "760",
           "761"
         ],
+        "R-Bahn": [
+          "RB60",
+          "RB61",
+          "RE1",
+          "RE2"
+        ],
         "Zug": [
           "RB60",
           "RB61",
@@ -63609,7 +63855,7 @@
           "SEV S8"
         ]
       },
-      "total_lines": 14
+      "total_lines": 18
     },
     {
       "id": "de:14625:6717",
@@ -66212,6 +66458,9 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RE50"
+        ],
         "Zug": [
           "RE50"
         ],
@@ -66219,7 +66468,7 @@
           "S1"
         ]
       },
-      "total_lines": 2
+      "total_lines": 3
     },
     {
       "id": "de:14628:3713",
@@ -66570,9 +66819,9 @@
     {
       "id": "de:14625:6435",
       "numeric_id": "33006435",
-      "name": "Am Sportplatz",
+      "name": "Rauschwitz",
       "city": "Rauschwitz b Kamenz",
-      "name_with_city": "Rauschwitz b Kamenz Am Sportplatz",
+      "name_with_city": "Rauschwitz b Kamenz Rauschwitz",
       "longitude": 14.134344,
       "latitude": 51.197946,
       "operators": [
@@ -66712,9 +66961,9 @@
     {
       "id": "de:14625:6436",
       "numeric_id": "33006436",
-      "name": "Zur Linde",
+      "name": "Rehnsdorf (Sachsen)",
       "city": "Rehnsdorf (Sachsen)",
-      "name_with_city": "Rehnsdorf (Sachsen) Zur Linde",
+      "name_with_city": "Rehnsdorf (Sachsen) Rehnsdorf (Sachsen)",
       "longitude": 14.105176,
       "latitude": 51.209732,
       "operators": [
@@ -67728,9 +67977,9 @@
     {
       "id": "de:14625:6974",
       "numeric_id": "33006974",
-      "name": "Scheibesee",
+      "name": "Riegel bei Hoyerswerda",
       "city": "Riegel b Hoyerswerda",
-      "name_with_city": "Riegel b Hoyerswerda Scheibesee",
+      "name_with_city": "Riegel b Hoyerswerda Riegel bei Hoyerswerda",
       "longitude": 14.357297,
       "latitude": 51.432284,
       "operators": [
@@ -67915,6 +68164,10 @@
           "D (Riesa)",
           "E (Riesa)"
         ],
+        "R-Bahn": [
+          "RB45",
+          "RE50"
+        ],
         "Zug": [
           "RB45",
           "RE50"
@@ -67924,7 +68177,7 @@
           "SEV RE50"
         ]
       },
-      "total_lines": 28
+      "total_lines": 30
     },
     {
       "id": "de:14627:5566",
@@ -71751,11 +72004,14 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB72"
+        ],
         "Zug": [
           "RB72"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14628:1958",
@@ -71811,11 +72067,14 @@
           "372",
           "SEV RB 72"
         ],
+        "R-Bahn": [
+          "RB72"
+        ],
         "Zug": [
           "RB72"
         ]
       },
-      "total_lines": 4
+      "total_lines": 5
     },
     {
       "id": "de:14628:1951",
@@ -72404,6 +72663,10 @@
         "Regionalbus": [
           "784"
         ],
+        "R-Bahn": [
+          "RE11",
+          "RE15"
+        ],
         "Zug": [
           "RE11",
           "RE15"
@@ -72413,7 +72676,7 @@
           "SEV RE15"
         ]
       },
-      "total_lines": 6
+      "total_lines": 8
     },
     {
       "id": "de:14625:8141",
@@ -73277,6 +73540,9 @@
           "268",
           "269"
         ],
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71",
           "U28"
@@ -73285,7 +73551,7 @@
           "SEV U28"
         ]
       },
-      "total_lines": 15
+      "total_lines": 16
     },
     {
       "id": "de:14628:3944",
@@ -74080,11 +74346,14 @@
         "Mitteldeutsche Regiobahn"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB45"
+        ],
         "Zug": [
           "RB45"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14627:5951",
@@ -75095,6 +75364,9 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RE50"
+        ],
         "Zug": [
           "RE50"
         ],
@@ -75102,7 +75374,7 @@
           "S1"
         ]
       },
-      "total_lines": 2
+      "total_lines": 3
     },
     {
       "id": "de:14628:3721",
@@ -75438,6 +75710,9 @@
         "Regionalbus": [
           "431"
         ],
+        "R-Bahn": [
+          "RB45"
+        ],
         "Zug": [
           "RB45"
         ],
@@ -75445,7 +75720,7 @@
           "SEV RB45"
         ]
       },
-      "total_lines": 4
+      "total_lines": 5
     },
     {
       "id": "de:14627:5981",
@@ -75733,9 +76008,9 @@
     {
       "id": "de:14627:4355",
       "numeric_id": "33004355",
-      "name": "Am Bindebach",
+      "name": "An der Triebe",
       "city": "Steinbach b Moritzb.",
-      "name_with_city": "Steinbach b Moritzb. Am Bindebach",
+      "name_with_city": "Steinbach b Moritzb. An der Triebe",
       "longitude": 13.62173,
       "latitude": 51.195373,
       "operators": [
@@ -75882,11 +76157,14 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB71"
+        ],
         "Zug": [
           "RB71"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14628:3839",
@@ -76060,24 +76338,6 @@
       "total_lines": 2
     },
     {
-      "id": "de:14625:6323",
-      "numeric_id": "33006323",
-      "name": "Am Gewerbepark",
-      "city": "Straßgräbchen",
-      "name_with_city": "Straßgräbchen Am Gewerbepark",
-      "longitude": 14.087919,
-      "latitude": 51.353485,
-      "operators": [
-        "RBO"
-      ],
-      "lines": {
-        "PlusBus": [
-          "531"
-        ]
-      },
-      "total_lines": 1
-    },
-    {
       "id": "de:14625:6322",
       "numeric_id": "33006322",
       "name": "Grünberg",
@@ -76112,6 +76372,24 @@
       "lines": {
         "Regionalbus": [
           "772"
+        ]
+      },
+      "total_lines": 1
+    },
+    {
+      "id": "de:14625:6323",
+      "numeric_id": "33006323",
+      "name": "TDDK",
+      "city": "Straßgräbchen",
+      "name_with_city": "Straßgräbchen TDDK",
+      "longitude": 14.087919,
+      "latitude": 51.353485,
+      "operators": [
+        "RBO"
+      ],
+      "lines": {
+        "PlusBus": [
+          "531"
         ]
       },
       "total_lines": 1
@@ -77262,6 +77540,10 @@
           "363",
           "382"
         ],
+        "R-Bahn": [
+          "RB30",
+          "RE3"
+        ],
         "Zug": [
           "RB30",
           "RE3"
@@ -77275,7 +77557,7 @@
           "SEV S3"
         ]
       },
-      "total_lines": 12
+      "total_lines": 14
     },
     {
       "id": "de:14628:1210",
@@ -77638,6 +77920,9 @@
           "439",
           "Sv313"
         ],
+        "R-Bahn": [
+          "RB45"
+        ],
         "Zug": [
           "RB45"
         ],
@@ -77645,7 +77930,7 @@
           "SEV RB45"
         ]
       },
-      "total_lines": 5
+      "total_lines": 6
     },
     {
       "id": "de:14627:5874",
@@ -79081,12 +79366,16 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB72",
+          "RE19"
+        ],
         "Zug": [
           "RB72",
           "RE19"
         ]
       },
-      "total_lines": 2
+      "total_lines": 4
     },
     {
       "id": "de:14628:3132",
@@ -79267,6 +79556,11 @@
           "RE18",
           "RE50"
         ],
+        "R-Bahn": [
+          "RE15",
+          "RE18",
+          "RE50"
+        ],
         "S-Bahn": [
           "S6"
         ],
@@ -79276,7 +79570,7 @@
           "SEV RE50"
         ]
       },
-      "total_lines": 12
+      "total_lines": 15
     },
     {
       "id": "de:14627:4137",
@@ -79390,11 +79684,10 @@
       ],
       "lines": {
         "Regionalbus": [
-          "411",
-          "Sv250"
+          "411"
         ]
       },
-      "total_lines": 2
+      "total_lines": 1
     },
     {
       "id": "de:14627:4151",
@@ -79447,7 +79740,6 @@
       ],
       "lines": {
         "Regionalbus": [
-          "403",
           "411",
           "459",
           "Sv152",
@@ -79457,7 +79749,7 @@
           "421"
         ]
       },
-      "total_lines": 6
+      "total_lines": 5
     },
     {
       "id": "de:14627:4406",
@@ -79787,11 +80079,14 @@
         "DB Regio AG Südost"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB33"
+        ],
         "Zug": [
           "RB33"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14612:6580",
@@ -79908,11 +80203,14 @@
         "Straßenbahn": [
           "7"
         ],
+        "R-Bahn": [
+          "RB33"
+        ],
         "Zug": [
           "RB33"
         ]
       },
-      "total_lines": 2
+      "total_lines": 3
     },
     {
       "id": "de:14612:6581",
@@ -81874,6 +82172,9 @@
         "Mitteldeutsche Regiobahn"
       ],
       "lines": {
+        "R-Bahn": [
+          "RB45"
+        ],
         "Zug": [
           "RB45"
         ],
@@ -81881,7 +82182,7 @@
           "SEV RB45"
         ]
       },
-      "total_lines": 2
+      "total_lines": 3
     },
     {
       "id": "de:14627:5850",
@@ -82380,6 +82681,9 @@
           "442",
           "451"
         ],
+        "R-Bahn": [
+          "RB45"
+        ],
         "Zug": [
           "RB45"
         ],
@@ -82387,7 +82691,7 @@
           "SEV RB45"
         ]
       },
-      "total_lines": 7
+      "total_lines": 8
     },
     {
       "id": "de:14627:5607",
@@ -82647,9 +82951,9 @@
     {
       "id": "de:14625:6450",
       "numeric_id": "33006450",
-      "name": "Abzweig Caßlau",
+      "name": "Kreuzung Zerna/Gränze",
       "city": "Zerna",
-      "name_with_city": "Zerna Abzweig Caßlau",
+      "name_with_city": "Zerna Kreuzung Zerna/Gränze",
       "longitude": 14.245331,
       "latitude": 51.280732,
       "operators": [
