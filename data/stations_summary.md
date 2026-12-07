@@ -164,6 +164,7 @@ Total stations: 3929
 - Neustadt in Sachsen Bahnhof: 11 lines
 - Pirna Clara-Zetkin-Straße: 11 lines
 - Pirna Copitz Herderstraße: 11 lines
+- Pirna Robert-Koch-Straße: 11 lines
 - Pulsnitz Bahnhof: 11 lines
 - Sebnitz Markt: 11 lines
 - Arnsdorf (b Dresden) Bahnhof: 10 lines
@@ -187,6 +188,5 @@ Total stations: 3929
 - Königswartha Kirchplatz: 10 lines
 - Lauta/Niederlausitz Bahnhof: 10 lines
 - Pirna Copitz Rudolf-Renner-Straße: 10 lines
-- Pirna Robert-Koch-Straße: 10 lines
 - Sebnitz Brückenschänke: 10 lines
 - Sebnitz Gartenstraße: 10 lines
