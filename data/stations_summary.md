@@ -53,7 +53,7 @@ Total stations: 3929
 - VGM: 1175 stations
 - DVB: 771 stations
 - RBO: 714 stations
-- DB Regio AG Südost: 124 stations
+- DB Regio AG Südost: 126 stations
 - VGH: 83 stations
 - SchmidtSchwarz GmbH & CO. KG: 73 stations
 - Omnibusunternehmen Gottfried Beck: 67 stations
