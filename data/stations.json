@@ -9591,8 +9591,8 @@
       "name": "Höhe",
       "city": "Dobra (b Stolpen)",
       "name_with_city": "Dobra (b Stolpen) Höhe",
-      "longitude": 14.026879,
-      "latitude": 51.011256,
+      "longitude": 14.026897,
+      "latitude": 51.008741,
       "operators": [
         "RVSOE"
       ],
@@ -61713,9 +61713,7 @@
       "name_with_city": "Porschdorf Haltepunkt",
       "longitude": 14.138476,
       "latitude": 50.943281,
-      "operators": [
-        "DB Regio AG Südost"
-      ],
+      "operators": [],
       "lines": {
         "Zug": [
           "U28"
@@ -78078,9 +78076,7 @@
       "name_with_city": "Ulbersdorf Bahnhof",
       "longitude": 14.220133,
       "latitude": 50.955523,
-      "operators": [
-        "DB Regio AG Südost"
-      ],
+      "operators": [],
       "lines": {
         "Zug": [
           "U28"

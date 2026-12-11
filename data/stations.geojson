@@ -13346,8 +13346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.026879,
-          51.011256
+          14.026897,
+          51.008741
         ]
       },
       "properties": {
@@ -84844,9 +84844,7 @@
         "name": "Haltepunkt",
         "city": "Porschdorf",
         "name_with_city": "Porschdorf Haltepunkt",
-        "operators": [
-          "DB Regio AG Südost"
-        ],
+        "operators": [],
         "lines": {
           "Zug": [
             "U28"
@@ -107537,9 +107535,7 @@
         "name": "Bahnhof",
         "city": "Ulbersdorf",
         "name_with_city": "Ulbersdorf Bahnhof",
-        "operators": [
-          "DB Regio AG Südost"
-        ],
+        "operators": [],
         "lines": {
           "Zug": [
             "U28"
