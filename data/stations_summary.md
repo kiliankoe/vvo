@@ -29,7 +29,7 @@ Total stations: 3929
 
 ## Stations by Transit Type
 
-- Regionalbus: 2738 stations
+- Regionalbus: 2743 stations
 - Stadtbus: 1370 stations
 - PlusBus: 682 stations
 - Anruflinienbus: 480 stations
@@ -50,10 +50,10 @@ Total stations: 3929
 ## Transit Operators
 
 - RVSOE: 1318 stations
-- VGM: 1175 stations
+- VGM: 1176 stations
 - DVB: 771 stations
 - RBO: 714 stations
-- DB Regio AG Südost: 124 stations
+- DB Regio AG Südost: 126 stations
 - VGH: 83 stations
 - SchmidtSchwarz GmbH & CO. KG: 73 stations
 - Omnibusunternehmen Gottfried Beck: 67 stations
@@ -75,6 +75,7 @@ Total stations: 3929
 - European Sleeper: 2 stations
 - FlixTrain: 2 stations
 - Nordsachsen Mobil: 2 stations
+- Ceske Drahy: 1 stations
 - Omnibusbetrieb Siegfried Wilhelm: 1 stations
 
 ## Major Transit Hubs (10+ lines)
@@ -161,7 +162,6 @@ Total stations: 3929
 - Niederau (b Meißen) Bahnhof: 11 lines
 - Pirna Clara-Zetkin-Straße: 11 lines
 - Pirna Copitz Herderstraße: 11 lines
-- Pirna Robert-Koch-Straße: 11 lines
 - Pulsnitz Bahnhof: 11 lines
 - Sebnitz Markt: 11 lines
 - Altenberg (Erzgeb) Bahnhof: 10 lines
@@ -179,6 +179,8 @@ Total stations: 3929
 - Dresden Prohlis Kaufpark Nickern: 10 lines
 - Königswartha Kirchplatz: 10 lines
 - Neustadt in Sachsen Bahnhof: 10 lines
+- Nossen Bahnhof: 10 lines
 - Pirna Copitz Rudolf-Renner-Straße: 10 lines
+- Pirna Robert-Koch-Straße: 10 lines
 - Sebnitz Brückenschänke: 10 lines
 - Sebnitz Gartenstraße: 10 lines
