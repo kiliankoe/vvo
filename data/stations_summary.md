@@ -50,7 +50,7 @@ Total stations: 3929
 ## Transit Operators
 
 - RVSOE: 1318 stations
-- VGM: 1176 stations
+- VGM: 1175 stations
 - DVB: 771 stations
 - RBO: 714 stations
 - DB Regio AG Südost: 126 stations
@@ -179,7 +179,6 @@ Total stations: 3929
 - Dresden Prohlis Kaufpark Nickern: 10 lines
 - Königswartha Kirchplatz: 10 lines
 - Neustadt in Sachsen Bahnhof: 10 lines
-- Nossen Bahnhof: 10 lines
 - Pirna Copitz Rudolf-Renner-Straße: 10 lines
 - Pirna Robert-Koch-Straße: 10 lines
 - Sebnitz Brückenschänke: 10 lines

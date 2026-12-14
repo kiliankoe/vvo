@@ -28311,10 +28311,11 @@
       ],
       "lines": {
         "Stadtbus": [
+          "161",
           "162"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14628:1178",
@@ -50654,16 +50655,9 @@
       "name_with_city": "Meißen Mittelberg",
       "longitude": 13.497699,
       "latitude": 51.153989,
-      "operators": [
-        "VGM"
-      ],
-      "lines": {
-        "Stadtbus": [
-          "A (Meißen)",
-          "B (Meißen)"
-        ]
-      },
-      "total_lines": 2
+      "operators": [],
+      "lines": {},
+      "total_lines": 0
     },
     {
       "id": "de:14627:4069",
@@ -55388,7 +55382,6 @@
         ],
         "PlusBus": [
           "418",
-          "424",
           "750"
         ],
         "Bus": [
@@ -55397,7 +55390,7 @@
           "761"
         ]
       },
-      "total_lines": 10
+      "total_lines": 9
     },
     {
       "id": "de:14627:4804",
@@ -60579,12 +60572,15 @@
         "RVSOE"
       ],
       "lines": {
+        "Stadtbus": [
+          "146"
+        ],
         "Regionalbus": [
           "226",
           "234"
         ]
       },
-      "total_lines": 2
+      "total_lines": 3
     },
     {
       "id": "de:14628:3373",
@@ -79416,10 +79412,11 @@
       ],
       "lines": {
         "Regionalbus": [
-          "411"
+          "411",
+          "Sv250"
         ]
       },
-      "total_lines": 1
+      "total_lines": 2
     },
     {
       "id": "de:14627:4151",
