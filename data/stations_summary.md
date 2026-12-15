@@ -30,7 +30,7 @@ Total stations: 3929
 ## Stations by Transit Type
 
 - Regionalbus: 2743 stations
-- Stadtbus: 1370 stations
+- Stadtbus: 1369 stations
 - PlusBus: 682 stations
 - Anruflinienbus: 480 stations
 - Straßenbahn: 269 stations
