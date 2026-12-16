@@ -229,12 +229,16 @@
             "374",
             "SEV RB 72"
           ],
+          "R-Bahn": [
+            "RB72",
+            "RE19"
+          ],
           "Zug": [
             "RB72",
             "RE19"
           ]
         },
-        "total_lines": 10
+        "total_lines": 12
       }
     },
     {
@@ -809,6 +813,12 @@
           "Regionalbus": [
             "755"
           ],
+          "R-Bahn": [
+            "RB60",
+            "RB61",
+            "RE1",
+            "RE2"
+          ],
           "Zug": [
             "RB60",
             "RB61",
@@ -819,7 +829,7 @@
             "S8"
           ]
         },
-        "total_lines": 6
+        "total_lines": 10
       }
     },
     {
@@ -1710,6 +1720,11 @@
           "Fähre": [
             "F 5"
           ],
+          "R-Bahn": [
+            "RE20",
+            "RE50",
+            "U28"
+          ],
           "Zug": [
             "RE20",
             "RE50",
@@ -1723,7 +1738,7 @@
             "SEV U28"
           ]
         },
-        "total_lines": 16
+        "total_lines": 19
       }
     },
     {
@@ -4822,6 +4837,12 @@
             "748",
             "750"
           ],
+          "R-Bahn": [
+            "RB60",
+            "RB61",
+            "RE1",
+            "RE2"
+          ],
           "Zug": [
             "RB60",
             "RB61",
@@ -4835,7 +4856,7 @@
             "SEV RE2"
           ]
         },
-        "total_lines": 22
+        "total_lines": 26
       }
     },
     {
@@ -7970,11 +7991,14 @@
           "Regionalbus": [
             "201"
           ],
+          "R-Bahn": [
+            "RB72"
+          ],
           "Zug": [
             "RB72"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -8217,11 +8241,14 @@
             "369",
             "SEV RB 72"
           ],
+          "R-Bahn": [
+            "RB72"
+          ],
           "Zug": [
             "RB72"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -8248,11 +8275,14 @@
             "368",
             "SEV RB 72"
           ],
+          "R-Bahn": [
+            "RB72"
+          ],
           "Zug": [
             "RB72"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -9580,7 +9610,7 @@
             "404",
             "423"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB31",
             "RE50"
           ],
@@ -9957,8 +9987,13 @@
             "460",
             "Sv210"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB31",
+            "RE15",
+            "RE18",
+            "RE50"
+          ],
+          "Zug": [
             "RE15",
             "RE18",
             "RE50"
@@ -9974,7 +10009,7 @@
             "SEV S1"
           ]
         },
-        "total_lines": 16
+        "total_lines": 19
       }
     },
     {
@@ -13716,6 +13751,9 @@
             "372",
             "SEV RB 72"
           ],
+          "R-Bahn": [
+            "RB72"
+          ],
           "Zug": [
             "RB72"
           ],
@@ -13723,7 +13761,7 @@
             "B (Heidenau)"
           ]
         },
-        "total_lines": 6
+        "total_lines": 7
       }
     },
     {
@@ -16520,7 +16558,7 @@
           "DB Regio AG Nordost"
         ],
         "lines": {
-          "Zug": [
+          "R-Bahn": [
             "RB31"
           ],
           "S-Bahn": [
@@ -16563,6 +16601,13 @@
           "Regionalbus": [
             "769"
           ],
+          "R-Bahn": [
+            "RB33",
+            "RB60",
+            "RB61",
+            "RE1",
+            "RE2"
+          ],
           "Zug": [
             "RB33",
             "RB60",
@@ -16583,7 +16628,7 @@
             "SEV S8"
           ]
         },
-        "total_lines": 18
+        "total_lines": 23
       }
     },
     {
@@ -16628,15 +16673,23 @@
             "92",
             "EV 10"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB30",
+            "RB60",
+            "RB61",
+            "RE1",
+            "RE18",
+            "RE2",
+            "RE3",
+            "RE50"
+          ],
+          "Zug": [
             "RB60",
             "RB61",
             "RE1",
             "RE15",
             "RE18",
             "RE2",
-            "RE3",
             "RE50"
           ],
           "S-Bahn": [
@@ -16652,7 +16705,7 @@
             "SEV S2"
           ]
         },
-        "total_lines": 32
+        "total_lines": 38
       }
     },
     {
@@ -16701,7 +16754,7 @@
           "Regionalbus": [
             "478"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB30",
             "RB31",
             "RB33",
@@ -16713,6 +16766,17 @@
             "RE18",
             "RE2",
             "RE3",
+            "RE50"
+          ],
+          "Zug": [
+            "RB33",
+            "RB60",
+            "RB61",
+            "RE1",
+            "RE15",
+            "RE17",
+            "RE18",
+            "RE2",
             "RE50"
           ],
           "S-Bahn": [
@@ -16732,7 +16796,7 @@
             "SEV S8"
           ]
         },
-        "total_lines": 33
+        "total_lines": 42
       }
     },
     {
@@ -21806,6 +21870,19 @@
           "Bus": [
             "400"
           ],
+          "R-Bahn": [
+            "RB30",
+            "RB60",
+            "RB61",
+            "RE1",
+            "RE18E",
+            "RE19",
+            "RE2",
+            "RE20",
+            "RE3",
+            "RE50",
+            "RE50X"
+          ],
           "Zug": [
             "RB30",
             "RB60",
@@ -21814,13 +21891,11 @@
             "RE15",
             "RE17",
             "RE18",
-            "RE18E",
             "RE19",
             "RE2",
             "RE20",
             "RE3",
-            "RE50",
-            "RE50X"
+            "RE50"
           ],
           "S-Bahn": [
             "S1",
@@ -21836,7 +21911,7 @@
             "SEV RE2"
           ]
         },
-        "total_lines": 41
+        "total_lines": 50
       }
     },
     {
@@ -22708,7 +22783,7 @@
           "DB Regio AG Nordost"
         ],
         "lines": {
-          "Zug": [
+          "R-Bahn": [
             "RB31"
           ],
           "S-Bahn": [
@@ -22737,7 +22812,7 @@
           "DB Regio AG Nordost"
         ],
         "lines": {
-          "Zug": [
+          "R-Bahn": [
             "RB31"
           ],
           "S-Bahn": [
@@ -22766,7 +22841,7 @@
           "DB Regio AG Nordost"
         ],
         "lines": {
-          "Zug": [
+          "R-Bahn": [
             "RB31"
           ],
           "S-Bahn": [
@@ -29765,9 +29840,12 @@
           "Regionalbus": [
             "386"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RE19",
             "RE20"
+          ],
+          "Zug": [
+            "RE19"
           ],
           "S-Bahn": [
             "S1",
@@ -29777,7 +29855,7 @@
             "SEV S1"
           ]
         },
-        "total_lines": 15
+        "total_lines": 16
       }
     },
     {
@@ -29843,9 +29921,12 @@
             "89",
             "EV 6"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RE19",
             "RE20"
+          ],
+          "Zug": [
+            "RE19"
           ],
           "S-Bahn": [
             "S1",
@@ -29860,7 +29941,7 @@
             "alita 89"
           ]
         },
-        "total_lines": 13
+        "total_lines": 14
       }
     },
     {
@@ -29928,9 +30009,12 @@
             "63",
             "85"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB30",
             "RE3"
+          ],
+          "Zug": [
+            "RB30"
           ],
           "S-Bahn": [
             "S3"
@@ -29941,7 +30025,7 @@
             "SEV S3"
           ]
         },
-        "total_lines": 9
+        "total_lines": 10
       }
     },
     {
@@ -29969,9 +30053,12 @@
             "65",
             "87"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RE19",
             "RE20"
+          ],
+          "Zug": [
+            "RE19"
           ],
           "S-Bahn": [
             "S1",
@@ -29981,7 +30068,7 @@
             "SEV S1"
           ]
         },
-        "total_lines": 8
+        "total_lines": 9
       }
     },
     {
@@ -30120,6 +30207,12 @@
             "EV 7",
             "EV 8"
           ],
+          "R-Bahn": [
+            "RB33",
+            "RB60",
+            "RB61",
+            "RE1"
+          ],
           "Zug": [
             "RB33",
             "RB60",
@@ -30139,7 +30232,7 @@
             "SEV S8"
           ]
         },
-        "total_lines": 16
+        "total_lines": 20
       }
     },
     {
@@ -30173,9 +30266,12 @@
             "68",
             "85"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RE19",
             "RE20"
+          ],
+          "Zug": [
+            "RE19"
           ],
           "S-Bahn": [
             "S1",
@@ -30185,7 +30281,7 @@
             "SEV S1"
           ]
         },
-        "total_lines": 12
+        "total_lines": 13
       }
     },
     {
@@ -30207,6 +30303,9 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RE19"
+          ],
           "Zug": [
             "RE19"
           ],
@@ -30215,7 +30314,7 @@
             "S2"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -34823,11 +34922,14 @@
             "234",
             "236"
           ],
+          "R-Bahn": [
+            "RB71"
+          ],
           "Zug": [
             "RB71"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -36438,7 +36540,7 @@
           "Regionalbus": [
             "462"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB31",
             "RE15"
           ],
@@ -38282,9 +38384,12 @@
           "PlusBus": [
             "348"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB30",
             "RE3"
+          ],
+          "Zug": [
+            "RB30"
           ],
           "S-Bahn": [
             "S3"
@@ -38295,7 +38400,7 @@
             "SEV S3"
           ]
         },
-        "total_lines": 13
+        "total_lines": 14
       }
     },
     {
@@ -38324,9 +38429,12 @@
             "161",
             "164"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB30",
             "RE3"
+          ],
+          "Zug": [
+            "RB30"
           ],
           "S-Bahn": [
             "S3"
@@ -38337,7 +38445,7 @@
             "SEV S3"
           ]
         },
-        "total_lines": 9
+        "total_lines": 10
       }
     },
     {
@@ -38379,9 +38487,12 @@
             "363",
             "376"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB30",
             "RE3"
+          ],
+          "Zug": [
+            "RB30"
           ],
           "S-Bahn": [
             "S3"
@@ -38392,7 +38503,7 @@
             "SEV S3"
           ]
         },
-        "total_lines": 18
+        "total_lines": 19
       }
     },
     {
@@ -38421,9 +38532,12 @@
             "345",
             "363"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB30",
             "RE3"
+          ],
+          "Zug": [
+            "RB30"
           ],
           "S-Bahn": [
             "S3"
@@ -38434,7 +38548,7 @@
             "SEV S3"
           ]
         },
-        "total_lines": 9
+        "total_lines": 10
       }
     },
     {
@@ -40316,12 +40430,16 @@
             "385",
             "SEV RB 72"
           ],
+          "R-Bahn": [
+            "RB72",
+            "RE19"
+          ],
           "Zug": [
             "RB72",
             "RE19"
           ]
         },
-        "total_lines": 6
+        "total_lines": 8
       }
     },
     {
@@ -40348,12 +40466,16 @@
             "385",
             "SEV RB 72"
           ],
+          "R-Bahn": [
+            "RB72",
+            "RE19"
+          ],
           "Zug": [
             "RB72",
             "RE19"
           ]
         },
-        "total_lines": 4
+        "total_lines": 6
       }
     },
     {
@@ -40981,12 +41103,16 @@
           "PlusBus": [
             "388"
           ],
+          "R-Bahn": [
+            "RB72",
+            "RE19"
+          ],
           "Zug": [
             "RB72",
             "RE19"
           ]
         },
-        "total_lines": 11
+        "total_lines": 13
       }
     },
     {
@@ -41205,6 +41331,9 @@
           "Regionalbus": [
             "450"
           ],
+          "R-Bahn": [
+            "RE50"
+          ],
           "Zug": [
             "RE50"
           ],
@@ -41212,7 +41341,7 @@
             "SEV RE50"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -43313,8 +43442,12 @@
             "463",
             "467"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB31",
+            "RE15",
+            "RE18"
+          ],
+          "Zug": [
             "RE15",
             "RE18"
           ],
@@ -43329,7 +43462,7 @@
             "A (Großenhain)"
           ]
         },
-        "total_lines": 23
+        "total_lines": 25
       }
     },
     {
@@ -45971,11 +46104,14 @@
           "Mitteldeutsche Regiobahn"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB45"
+          ],
           "Zug": [
             "RB45"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -47033,11 +47169,14 @@
           "Ersatzverkehr": [
             "SEV U28"
           ],
+          "R-Bahn": [
+            "U28"
+          ],
           "Zug": [
             "U28"
           ]
         },
-        "total_lines": 6
+        "total_lines": 7
       }
     },
     {
@@ -47874,10 +48013,14 @@
             "372",
             "SEV RB 72"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB72",
             "RE19",
             "RE20"
+          ],
+          "Zug": [
+            "RB72",
+            "RE19"
           ],
           "S-Bahn": [
             "S1",
@@ -47887,7 +48030,7 @@
             "SEV S1"
           ]
         },
-        "total_lines": 17
+        "total_lines": 19
       }
     },
     {
@@ -49112,11 +49255,14 @@
             "234",
             "265"
           ],
+          "R-Bahn": [
+            "RB71"
+          ],
           "Zug": [
             "RB71"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -49469,6 +49615,9 @@
             "760",
             "769"
           ],
+          "R-Bahn": [
+            "RB33"
+          ],
           "Zug": [
             "RB33"
           ],
@@ -49476,7 +49625,7 @@
             "SEV RB33"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -51230,6 +51379,11 @@
             "3 (Hoyerswerda)",
             "5 (Hoyerswerda)"
           ],
+          "R-Bahn": [
+            "RB64",
+            "RE11",
+            "RE15"
+          ],
           "Zug": [
             "RB64",
             "RE11",
@@ -51241,7 +51395,7 @@
             "SEV RE15"
           ]
         },
-        "total_lines": 22
+        "total_lines": 25
       }
     },
     {
@@ -51776,6 +51930,9 @@
           "Stadtbus": [
             "4 (Hoyerswerda)"
           ],
+          "R-Bahn": [
+            "RB64"
+          ],
           "Zug": [
             "RB64"
           ],
@@ -51783,7 +51940,7 @@
             "SEV RB64"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -53027,9 +53184,13 @@
         "city": "Hänichen",
         "name_with_city": "Hänichen Am Käferberg",
         "operators": [
+          "DVB",
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "88"
+          ],
           "Regionalbus": [
             "352",
             "353",
@@ -53040,7 +53201,7 @@
             "360"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -53085,9 +53246,13 @@
         "city": "Hänichen",
         "name_with_city": "Hänichen Pulverweg",
         "operators": [
+          "DVB",
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "88"
+          ],
           "Regionalbus": [
             "352",
             "353",
@@ -53098,7 +53263,7 @@
             "360"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -53117,14 +53282,18 @@
         "city": "Hänichen",
         "name_with_city": "Hänichen Wilischblick",
         "operators": [
+          "DVB",
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "88"
+          ],
           "Regionalbus": [
             "353"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -53315,6 +53484,9 @@
             "375",
             "382"
           ],
+          "R-Bahn": [
+            "RB30"
+          ],
           "Zug": [
             "RB30"
           ],
@@ -53322,7 +53494,7 @@
             "S3"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -57353,9 +57525,12 @@
             "363",
             "379"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB30",
             "RE3"
+          ],
+          "Zug": [
+            "RB30"
           ],
           "S-Bahn": [
             "S3"
@@ -57366,7 +57541,7 @@
             "SEV S3"
           ]
         },
-        "total_lines": 9
+        "total_lines": 10
       }
     },
     {
@@ -57782,11 +57957,14 @@
           "Ersatzverkehr": [
             "SEV U28"
           ],
+          "R-Bahn": [
+            "U28"
+          ],
           "Zug": [
             "U28"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -58768,8 +58946,12 @@
             "251",
             "252"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RE20",
+            "RE50",
+            "U28"
+          ],
+          "Zug": [
             "RE50",
             "U28"
           ],
@@ -58780,7 +58962,7 @@
             "SEV S1"
           ]
         },
-        "total_lines": 8
+        "total_lines": 10
       }
     },
     {
@@ -59002,11 +59184,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB71"
+          ],
           "Zug": [
             "RB71"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -59515,6 +59700,9 @@
             "762",
             "766"
           ],
+          "R-Bahn": [
+            "RB33"
+          ],
           "Zug": [
             "RB33"
           ],
@@ -59522,7 +59710,7 @@
             "SEV RB33"
           ]
         },
-        "total_lines": 9
+        "total_lines": 10
       }
     },
     {
@@ -59843,6 +60031,9 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RE50"
+          ],
           "Zug": [
             "RE50"
           ],
@@ -59850,7 +60041,7 @@
             "S1"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -60354,11 +60545,14 @@
             "202",
             "SEV RB 72"
           ],
+          "R-Bahn": [
+            "RB72"
+          ],
           "Zug": [
             "RB72"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -60471,6 +60665,10 @@
             "455",
             "456"
           ],
+          "R-Bahn": [
+            "RE15",
+            "RE18"
+          ],
           "Zug": [
             "RE15",
             "RE18"
@@ -60479,7 +60677,7 @@
             "SEV RE15"
           ]
         },
-        "total_lines": 5
+        "total_lines": 7
       }
     },
     {
@@ -60863,6 +61061,11 @@
           "Stadtbus": [
             "78"
           ],
+          "R-Bahn": [
+            "RB60",
+            "RB61",
+            "RE1"
+          ],
           "Zug": [
             "RB60",
             "RB61",
@@ -60872,7 +61075,7 @@
             "S8"
           ]
         },
-        "total_lines": 5
+        "total_lines": 8
       }
     },
     {
@@ -61431,11 +61634,14 @@
           "PlusBus": [
             "261"
           ],
+          "R-Bahn": [
+            "RB71"
+          ],
           "Zug": [
             "RB71"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -61508,11 +61714,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB71"
+          ],
           "Zug": [
             "RB71"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -61881,12 +62090,16 @@
             "385",
             "SEV RB 72"
           ],
+          "R-Bahn": [
+            "RB72",
+            "RE19"
+          ],
           "Zug": [
             "RB72",
             "RE19"
           ]
         },
-        "total_lines": 5
+        "total_lines": 7
       }
     },
     {
@@ -62055,6 +62268,10 @@
             "778",
             "784"
           ],
+          "R-Bahn": [
+            "RE11",
+            "RE15"
+          ],
           "Zug": [
             "RE11",
             "RE15"
@@ -62064,7 +62281,7 @@
             "SEV RE15"
           ]
         },
-        "total_lines": 8
+        "total_lines": 10
       }
     },
     {
@@ -62554,6 +62771,9 @@
           "Regionalbus": [
             "756"
           ],
+          "R-Bahn": [
+            "RB33"
+          ],
           "Zug": [
             "RB33"
           ],
@@ -62561,7 +62781,7 @@
             "SEV RB33"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -64785,11 +65005,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB71"
+          ],
           "Zug": [
             "RB71"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -65034,11 +65257,14 @@
             "776",
             "785"
           ],
+          "R-Bahn": [
+            "RB64"
+          ],
           "Zug": [
             "RB64"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -72638,11 +72864,14 @@
             "202",
             "372"
           ],
+          "R-Bahn": [
+            "RB72"
+          ],
           "Zug": [
             "RB72"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -74189,6 +74418,9 @@
             "264",
             "267"
           ],
+          "R-Bahn": [
+            "RB71"
+          ],
           "Zug": [
             "RB71"
           ],
@@ -74197,7 +74429,7 @@
             "SEV U28"
           ]
         },
-        "total_lines": 10
+        "total_lines": 11
       }
     },
     {
@@ -75213,10 +75445,13 @@
             "459",
             "Sv250"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB31",
             "RE15",
             "RE18",
+            "RE50"
+          ],
+          "Zug": [
             "RE50"
           ],
           "S-Bahn": [
@@ -75228,7 +75463,7 @@
             "SEV RE50"
           ]
         },
-        "total_lines": 11
+        "total_lines": 12
       }
     },
     {
@@ -75775,7 +76010,7 @@
             "423",
             "Sv180"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB31"
           ],
           "S-Bahn": [
@@ -76869,6 +77104,9 @@
             "450",
             "451"
           ],
+          "R-Bahn": [
+            "RE50"
+          ],
           "Zug": [
             "RE50"
           ],
@@ -76876,7 +77114,7 @@
             "SEV RE50"
           ]
         },
-        "total_lines": 7
+        "total_lines": 8
       }
     },
     {
@@ -79481,6 +79719,9 @@
             "761",
             "769"
           ],
+          "R-Bahn": [
+            "RB33"
+          ],
           "Zug": [
             "RB33"
           ],
@@ -79488,7 +79729,7 @@
             "SEV RB33"
           ]
         },
-        "total_lines": 6
+        "total_lines": 7
       }
     },
     {
@@ -79592,6 +79833,9 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB33"
+          ],
           "Zug": [
             "RB33"
           ],
@@ -79599,7 +79843,7 @@
             "SEV RB33"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -79735,11 +79979,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB33"
+          ],
           "Zug": [
             "RB33"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -81631,9 +81878,13 @@
           "DB Regio AG Südost"
         ],
         "lines": {
-          "Zug": [
+          "R-Bahn": [
             "RB71",
             "RE20",
+            "RE50"
+          ],
+          "Zug": [
+            "RB71",
             "RE50"
           ],
           "S-Bahn": [
@@ -81641,7 +81892,7 @@
             "S2"
           ]
         },
-        "total_lines": 5
+        "total_lines": 7
       }
     },
     {
@@ -82701,11 +82952,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB71"
+          ],
           "Zug": [
             "RB71"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -82727,11 +82981,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB71"
+          ],
           "Zug": [
             "RB71"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -84857,11 +85114,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "U28"
+          ],
           "Zug": [
             "U28"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -85151,12 +85411,14 @@
         "city": "Possendorf (Bannewitz)",
         "name_with_city": "Possendorf (Bannewitz) Kastanienallee",
         "operators": [
+          "DVB",
           "RVSOE"
         ],
         "lines": {
           "Stadtbus": [
             "162",
-            "356"
+            "356",
+            "88"
           ],
           "Regionalbus": [
             "347",
@@ -85169,7 +85431,7 @@
             "360"
           ]
         },
-        "total_lines": 8
+        "total_lines": 9
       }
     },
     {
@@ -85922,8 +86184,13 @@
             "410",
             "463"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB31",
+            "RE15",
+            "RE18",
+            "RE50"
+          ],
+          "Zug": [
             "RE15",
             "RE18",
             "RE50"
@@ -85937,7 +86204,7 @@
             "SEV RE50"
           ]
         },
-        "total_lines": 12
+        "total_lines": 15
       }
     },
     {
@@ -87486,6 +87753,12 @@
             "760",
             "761"
           ],
+          "R-Bahn": [
+            "RB60",
+            "RB61",
+            "RE1",
+            "RE2"
+          ],
           "Zug": [
             "RB60",
             "RB61",
@@ -87499,7 +87772,7 @@
             "SEV S8"
           ]
         },
-        "total_lines": 14
+        "total_lines": 18
       }
     },
     {
@@ -88461,7 +88734,7 @@
           "Regionalbus": [
             "400"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB31"
           ],
           "S-Bahn": [
@@ -89780,7 +90053,7 @@
             "475",
             "476"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RE15"
           ],
           "S-Bahn": [
@@ -89816,8 +90089,11 @@
             "475",
             "Sv280"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RE15",
+            "RE50"
+          ],
+          "Zug": [
             "RE50"
           ],
           "S-Bahn": [
@@ -89829,7 +90105,7 @@
             "SEV S1"
           ]
         },
-        "total_lines": 8
+        "total_lines": 9
       }
     },
     {
@@ -89882,7 +90158,7 @@
           "Stadtbus": [
             "72"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RE15"
           ],
           "S-Bahn": [
@@ -89912,7 +90188,7 @@
           "DB Regio AG Südost"
         ],
         "lines": {
-          "Zug": [
+          "R-Bahn": [
             "RE15"
           ],
           "S-Bahn": [
@@ -91131,6 +91407,9 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RE50"
+          ],
           "Zug": [
             "RE50"
           ],
@@ -91138,7 +91417,7 @@
             "S1"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -91394,11 +91673,14 @@
           "Ersatzverkehr": [
             "SEV U28"
           ],
+          "R-Bahn": [
+            "U28"
+          ],
           "Zug": [
             "U28"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -93490,6 +93772,10 @@
             "D (Riesa)",
             "E (Riesa)"
           ],
+          "R-Bahn": [
+            "RB45",
+            "RE50"
+          ],
           "Zug": [
             "RB45",
             "RE50"
@@ -93499,7 +93785,7 @@
             "SEV RE50"
           ]
         },
-        "total_lines": 28
+        "total_lines": 30
       }
     },
     {
@@ -95701,15 +95987,19 @@
         "city": "Rippien",
         "name_with_city": "Rippien Dorfplatz",
         "operators": [
+          "DVB",
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "88"
+          ],
           "Regionalbus": [
             "351",
             "353"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -95728,15 +96018,19 @@
         "city": "Rippien",
         "name_with_city": "Rippien Nöthnitzer Straße",
         "operators": [
+          "DVB",
           "RVSOE"
         ],
         "lines": {
+          "Stadtbus": [
+            "88"
+          ],
           "Regionalbus": [
             "351",
             "353"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -98790,11 +99084,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB72"
+          ],
           "Zug": [
             "RB72"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -98874,11 +99171,14 @@
             "372",
             "SEV RB 72"
           ],
+          "R-Bahn": [
+            "RB72"
+          ],
           "Zug": [
             "RB72"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -99415,15 +99715,18 @@
           "DB Regio AG Südost"
         ],
         "lines": {
-          "Zug": [
+          "R-Bahn": [
             "RE20",
             "U28"
           ],
           "S-Bahn": [
             "S1"
+          ],
+          "Zug": [
+            "U28"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -99699,6 +100002,10 @@
           "Regionalbus": [
             "784"
           ],
+          "R-Bahn": [
+            "RE11",
+            "RE15"
+          ],
           "Zug": [
             "RE11",
             "RE15"
@@ -99708,7 +100015,7 @@
             "SEV RE15"
           ]
         },
-        "total_lines": 6
+        "total_lines": 8
       }
     },
     {
@@ -100123,15 +100430,18 @@
           "DB Regio AG Südost"
         ],
         "lines": {
-          "Zug": [
+          "R-Bahn": [
             "RE20",
             "U28"
           ],
           "S-Bahn": [
             "S1"
+          ],
+          "Zug": [
+            "U28"
           ]
         },
-        "total_lines": 3
+        "total_lines": 4
       }
     },
     {
@@ -100908,6 +101218,10 @@
             "268",
             "269"
           ],
+          "R-Bahn": [
+            "RB71",
+            "U28"
+          ],
           "Zug": [
             "RB71",
             "U28"
@@ -100916,7 +101230,7 @@
             "SEV U28"
           ]
         },
-        "total_lines": 15
+        "total_lines": 17
       }
     },
     {
@@ -101972,11 +102286,14 @@
           "Mitteldeutsche Regiobahn"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB45"
+          ],
           "Zug": [
             "RB45"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -103403,6 +103720,9 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RE50"
+          ],
           "Zug": [
             "RE50"
           ],
@@ -103410,7 +103730,7 @@
             "S1"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -103874,6 +104194,9 @@
           "Regionalbus": [
             "431"
           ],
+          "R-Bahn": [
+            "RB45"
+          ],
           "Zug": [
             "RB45"
           ],
@@ -103881,7 +104204,7 @@
             "SEV RB45"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -104494,11 +104817,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB71"
+          ],
           "Zug": [
             "RB71"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -106418,6 +106744,10 @@
             "363",
             "382"
           ],
+          "R-Bahn": [
+            "RB30",
+            "RE3"
+          ],
           "Zug": [
             "RB30",
             "RE3"
@@ -106431,7 +106761,7 @@
             "SEV S3"
           ]
         },
-        "total_lines": 12
+        "total_lines": 14
       }
     },
     {
@@ -106938,6 +107268,9 @@
             "439",
             "Sv313"
           ],
+          "R-Bahn": [
+            "RB45"
+          ],
           "Zug": [
             "RB45"
           ],
@@ -106945,7 +107278,7 @@
             "SEV RB45"
           ]
         },
-        "total_lines": 5
+        "total_lines": 6
       }
     },
     {
@@ -107555,11 +107888,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "U28"
+          ],
           "Zug": [
             "U28"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -108967,12 +109303,16 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB72",
+            "RE19"
+          ],
           "Zug": [
             "RB72",
             "RE19"
           ]
         },
-        "total_lines": 2
+        "total_lines": 4
       }
     },
     {
@@ -109219,8 +109559,13 @@
           "PlusBus": [
             "421"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB31",
+            "RE15",
+            "RE18",
+            "RE50"
+          ],
+          "Zug": [
             "RE15",
             "RE18",
             "RE50"
@@ -109234,7 +109579,7 @@
             "SEV RE50"
           ]
         },
-        "total_lines": 12
+        "total_lines": 15
       }
     },
     {
@@ -109951,11 +110296,14 @@
           "DB Regio AG Südost"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB33"
+          ],
           "Zug": [
             "RB33"
           ]
         },
-        "total_lines": 1
+        "total_lines": 2
       }
     },
     {
@@ -110112,11 +110460,14 @@
           "Straßenbahn": [
             "7"
           ],
+          "R-Bahn": [
+            "RB33"
+          ],
           "Zug": [
             "RB33"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -112830,6 +113181,9 @@
           "Mitteldeutsche Regiobahn"
         ],
         "lines": {
+          "R-Bahn": [
+            "RB45"
+          ],
           "Zug": [
             "RB45"
           ],
@@ -112837,7 +113191,7 @@
             "SEV RB45"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -113089,7 +113443,7 @@
           "Regionalbus": [
             "467"
           ],
-          "Zug": [
+          "R-Bahn": [
             "RB31",
             "RE15"
           ],
@@ -113520,6 +113874,9 @@
             "442",
             "451"
           ],
+          "R-Bahn": [
+            "RB45"
+          ],
           "Zug": [
             "RB45"
           ],
@@ -113527,7 +113884,7 @@
             "SEV RB45"
           ]
         },
-        "total_lines": 7
+        "total_lines": 8
       }
     },
     {
