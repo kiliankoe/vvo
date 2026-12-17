@@ -6444,8 +6444,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.829842,
-          50.964231
+          13.830157,
+          50.965255
         ]
       },
       "properties": {
@@ -42372,8 +42372,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.924588,
-          50.994308
+          13.923842,
+          50.992974
         ]
       },
       "properties": {
@@ -53184,13 +53184,9 @@
         "city": "Hänichen",
         "name_with_city": "Hänichen Am Käferberg",
         "operators": [
-          "DVB",
           "RVSOE"
         ],
         "lines": {
-          "Stadtbus": [
-            "88"
-          ],
           "Regionalbus": [
             "352",
             "353",
@@ -53201,7 +53197,7 @@
             "360"
           ]
         },
-        "total_lines": 6
+        "total_lines": 5
       }
     },
     {
@@ -53246,13 +53242,9 @@
         "city": "Hänichen",
         "name_with_city": "Hänichen Pulverweg",
         "operators": [
-          "DVB",
           "RVSOE"
         ],
         "lines": {
-          "Stadtbus": [
-            "88"
-          ],
           "Regionalbus": [
             "352",
             "353",
@@ -53263,7 +53255,7 @@
             "360"
           ]
         },
-        "total_lines": 6
+        "total_lines": 5
       }
     },
     {
@@ -53282,18 +53274,14 @@
         "city": "Hänichen",
         "name_with_city": "Hänichen Wilischblick",
         "operators": [
-          "DVB",
           "RVSOE"
         ],
         "lines": {
-          "Stadtbus": [
-            "88"
-          ],
           "Regionalbus": [
             "353"
           ]
         },
-        "total_lines": 2
+        "total_lines": 1
       }
     },
     {
@@ -54008,8 +53996,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.113108,
-          51.284901
+          14.114563,
+          51.285244
         ]
       },
       "properties": {
@@ -83023,8 +83011,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.935152,
-          50.986392
+          13.935116,
+          50.986341
         ]
       },
       "properties": {
@@ -85411,14 +85399,12 @@
         "city": "Possendorf (Bannewitz)",
         "name_with_city": "Possendorf (Bannewitz) Kastanienallee",
         "operators": [
-          "DVB",
           "RVSOE"
         ],
         "lines": {
           "Stadtbus": [
             "162",
-            "356",
-            "88"
+            "356"
           ],
           "Regionalbus": [
             "347",
@@ -85431,7 +85417,7 @@
             "360"
           ]
         },
-        "total_lines": 9
+        "total_lines": 8
       }
     },
     {
@@ -95987,19 +95973,15 @@
         "city": "Rippien",
         "name_with_city": "Rippien Dorfplatz",
         "operators": [
-          "DVB",
           "RVSOE"
         ],
         "lines": {
-          "Stadtbus": [
-            "88"
-          ],
           "Regionalbus": [
             "351",
             "353"
           ]
         },
-        "total_lines": 3
+        "total_lines": 2
       }
     },
     {
@@ -96018,19 +96000,15 @@
         "city": "Rippien",
         "name_with_city": "Rippien Nöthnitzer Straße",
         "operators": [
-          "DVB",
           "RVSOE"
         ],
         "lines": {
-          "Stadtbus": [
-            "88"
-          ],
           "Regionalbus": [
             "351",
             "353"
           ]
         },
-        "total_lines": 3
+        "total_lines": 2
       }
     },
     {

@@ -30,7 +30,7 @@ Total stations: 3929
 ## Stations by Transit Type
 
 - Regionalbus: 2743 stations
-- Stadtbus: 1374 stations
+- Stadtbus: 1369 stations
 - PlusBus: 682 stations
 - Anruflinienbus: 480 stations
 - Straßenbahn: 269 stations
@@ -52,7 +52,7 @@ Total stations: 3929
 
 - RVSOE: 1318 stations
 - VGM: 1175 stations
-- DVB: 777 stations
+- DVB: 771 stations
 - RBO: 714 stations
 - DB Regio AG Südost: 126 stations
 - VGH: 83 stations
