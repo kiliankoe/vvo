@@ -1,6 +1,6 @@
 # VVO Station Data Summary
 
-Total stations: 3929
+Total stations: 3930
 
 ## Stations by City
 
@@ -29,7 +29,7 @@ Total stations: 3929
 
 ## Stations by Transit Type
 
-- Regionalbus: 2743 stations
+- Regionalbus: 2744 stations
 - Stadtbus: 1369 stations
 - PlusBus: 682 stations
 - Anruflinienbus: 480 stations
@@ -38,6 +38,7 @@ Total stations: 3929
 - Ersatzverkehr: 103 stations
 - R-Bahn: 102 stations
 - Taktbus: 101 stations
+- Zug: 90 stations
 - S-Bahn: 67 stations
 - Bus: 57 stations
 - Fähre: 29 stations
@@ -49,9 +50,9 @@ Total stations: 3929
 
 ## Transit Operators
 
-- RVSOE: 1318 stations
+- RVSOE: 1319 stations
 - VGM: 1175 stations
-- DVB: 771 stations
+- DVB: 770 stations
 - RBO: 714 stations
 - DB Regio AG Südost: 129 stations
 - VGH: 83 stations
@@ -80,105 +81,118 @@ Total stations: 3929
 
 ## Major Transit Hubs (10+ lines)
 
-- Dresden Hauptbahnhof: 41 lines
-- Dresden Bahnhof Neustadt: 33 lines
+- Dresden Hauptbahnhof: 51 lines
+- Dresden Bahnhof Neustadt: 43 lines
+- Dresden Bahnhof Mitte: 38 lines
 - Meißen Busbahnhof: 33 lines
-- Dresden Bahnhof Mitte: 32 lines
 - Pirna ZOB / Bahnhof: 30 lines
-- Riesa Busbahnhof / Bahnhof: 28 lines
-- Großenhain Cottbuser Bahnhof: 23 lines
-- Bischofswerda Bahnhof: 22 lines
-- Hoyerswerda Bahnhof: 22 lines
+- Riesa Busbahnhof / Bahnhof: 30 lines
+- Bischofswerda Bahnhof: 26 lines
+- Großenhain Cottbuser Bahnhof: 25 lines
+- Hoyerswerda Bahnhof: 25 lines
+- Dresden Bahnhof Klotzsche: 23 lines
 - Kamenz Bahnhof: 22 lines
 - Meißen Altstadtbrücke: 21 lines
 - Meißen Bahnhofstraße: 21 lines
 - Pirna Breite Straße: 21 lines
+- Coswig (b Dresden) Bahnhof: 20 lines
+- Dresden S-Bf. Industriegelände: 20 lines
 - Dresden Trachenberger Platz: 20 lines
+- Bad Schandau Nationalparkbahnhof: 19 lines
+- Freital S-Bf. / Busbf. Deuben: 19 lines
+- Heidenau (Sachs) Bahnhof: 19 lines
 - Riesa Alexander-Puschkin-Platz: 19 lines
 - Riesa Rudolf-Breitscheid-Straße: 19 lines
-- Dresden Bahnhof Klotzsche: 18 lines
 - Dresden Postplatz: 18 lines
-- Freital S-Bf. / Busbf. Deuben: 18 lines
 - Lommatzsch Busbahnhof: 18 lines
+- Radeberg Bahnhof: 18 lines
 - Dresden Liststraße: 17 lines
 - Dresden Walpurgisstraße: 17 lines
 - Großenhain Lessingplatz: 17 lines
 - Großenhain Mozartallee: 17 lines
-- Heidenau (Sachs) Bahnhof: 17 lines
 - Pirna Copitz Schulstraße: 17 lines
 - Riesa Friedrich-Engels-Straße: 17 lines
-- Bad Schandau Nationalparkbahnhof: 16 lines
-- Coswig (b Dresden) Bahnhof: 16 lines
+- Sebnitz Bahnhof: 17 lines
 - Dresden Prager Straße: 16 lines
-- Dresden S-Bf. Industriegelände: 16 lines
+- Dresden S-Bahnhof Dobritz: 16 lines
 - Großenhain Franz-Schubert-Allee: 16 lines
 - Kamenz Macherstraße: 16 lines
 - Meißen S-Bahnhof Altstadt: 16 lines
 - Riesa Sachsenhof: 16 lines
-- Dresden S-Bahnhof Dobritz: 15 lines
+- Dresden Tharandter Straße: 15 lines
 - Kamenz Schwimmhalle: 15 lines
 - Meißen Uferstraße: 15 lines
-- Sebnitz Bahnhof: 15 lines
+- Priestewitz Bahnhof: 15 lines
 - Sebnitz Busbahnhof: 15 lines
+- Weinböhla Haltepunkt: 15 lines
 - Dippoldiswalde Busbahnhof: 14 lines
-- Dresden Tharandter Straße: 14 lines
+- Dresden Dahlienweg: 14 lines
+- Dresden Großenhainer Platz: 14 lines
+- Dresden S-Bahnhof Niedersedlitz: 14 lines
+- Freital S-Bahnhof Hainsberg: 14 lines
 - Hoyerswerda Behördenpark: 14 lines
 - Hoyerswerda Lausitzer Platz: 14 lines
 - Kamenz Landesämter: 14 lines
 - Lommatzsch Parkstraße: 14 lines
 - Meißen Neugasse: 14 lines
 - Meißen Talbad: 14 lines
-- Radeberg Bahnhof: 14 lines
-- Dresden Dahlienweg: 13 lines
-- Dresden Großenhainer Platz: 13 lines
+- Tharandt Bahnhof: 14 lines
+- Cossebaude/Neu-Leuteritz Bahnhof: 13 lines
+- Dresden Coventrystraße: 13 lines
+- Dresden Julius-Vahlteich-Straße: 13 lines
 - Dresden Pirnaischer Platz: 13 lines
-- Dresden S-Bahnhof Niedersedlitz: 13 lines
+- Dresden Prohlis Gleisschleife: 13 lines
+- Dresden S-Bf. Strehlen: 13 lines
 - Dresden Zeithainer Straße: 13 lines
-- Freital S-Bahnhof Hainsberg: 13 lines
+- Glashütte (Sachs) Bahnhof / Busbahnhof: 13 lines
 - Kamenz Flugplatz: 13 lines
 - Nossen Markt: 13 lines
 - Nossen Talstraße: 13 lines
-- Cossebaude/Neu-Leuteritz Bahnhof: 12 lines
-- Dresden Coventrystraße: 12 lines
-- Dresden Julius-Vahlteich-Straße: 12 lines
-- Dresden Prohlis Gleisschleife: 12 lines
-- Dresden S-Bf. Strehlen: 12 lines
+- Altenberg (Erzgeb) Bahnhof: 12 lines
+- Dresden Bahnhof Neustadt (Hansastraße): 12 lines
+- Dresden Kirschenstraße: 12 lines
+- Dresden Merianplatz: 12 lines
+- Dresden Pennricher Straße: 12 lines
+- Dresden S-Bf. Freiberger Straße: 12 lines
 - Dresden Schillerplatz: 12 lines
-- Priestewitz Bahnhof: 12 lines
+- Dresden Schlehenstraße: 12 lines
+- Niederau (b Meißen) Bahnhof: 12 lines
 - Riesa Goethestraße: 12 lines
 - Sebnitz Schandauer Straße: 12 lines
-- Tharandt Bahnhof: 12 lines
-- Weinböhla Haltepunkt: 12 lines
 - Bad Schandau Elbkai: 11 lines
-- Dresden Bahnhof Neustadt (Hansastraße): 11 lines
-- Dresden Kirschenstraße: 11 lines
-- Dresden Merianplatz: 11 lines
-- Dresden Pennricher Straße: 11 lines
-- Dresden S-Bf. Freiberger Straße: 11 lines
-- Dresden Schlehenstraße: 11 lines
-- Glashütte (Sachs) Bahnhof / Busbahnhof: 11 lines
+- Dresden Betriebshof Gorbitz: 11 lines
+- Dresden Chamissostraße: 11 lines
+- Dresden Hebbelplatz: 11 lines
+- Dresden Koblenzer Straße: 11 lines
+- Dresden Lößnitzstraße: 11 lines
+- Dresden Malterstraße: 11 lines
 - Gompitz Gompitzer Höhe: 11 lines
 - Großenhain Hohe Straße: 11 lines
-- Niederau (b Meißen) Bahnhof: 11 lines
+- Neustadt in Sachsen Bahnhof: 11 lines
 - Pirna Clara-Zetkin-Straße: 11 lines
 - Pirna Copitz Herderstraße: 11 lines
 - Pulsnitz Bahnhof: 11 lines
 - Sebnitz Markt: 11 lines
-- Altenberg (Erzgeb) Bahnhof: 10 lines
+- Arnsdorf (b Dresden) Bahnhof: 10 lines
 - Bischofswerda Schulstraße: 10 lines
+- Dresden Amalie-Dietrich-Platz: 10 lines
 - Dresden Anton-/Leipziger Straße: 10 lines
-- Dresden Betriebshof Gorbitz: 10 lines
-- Dresden Chamissostraße: 10 lines
+- Dresden Bünaustraße: 10 lines
 - Dresden Hauptbahnhof Nord: 10 lines
-- Dresden Hebbelplatz: 10 lines
-- Dresden Koblenzer Straße: 10 lines
 - Dresden Kongresszentrum / Haus der Presse: 10 lines
+- Dresden Koreanischer Platz: 10 lines
 - Dresden Lennéplatz: 10 lines
-- Dresden Lößnitzstraße: 10 lines
-- Dresden Malterstraße: 10 lines
+- Dresden Nürnberger Platz: 10 lines
 - Dresden Prohlis Kaufpark Nickern: 10 lines
+- Dresden S-Bahnhof Plauen: 10 lines
+- Freital S-Bahnhof Potschappel: 10 lines
+- Freital S-Bf. Hainsberg West: 10 lines
+- Klingenberg (Sachs) Bahnhof: 10 lines
+- Krippen Bahnhof: 10 lines
+- Königsbrück Bahnhof: 10 lines
 - Königswartha Kirchplatz: 10 lines
-- Neustadt in Sachsen Bahnhof: 10 lines
+- Lauta/Niederlausitz Bahnhof: 10 lines
+- Niederwartha Haltepunkt: 10 lines
 - Pirna Copitz Rudolf-Renner-Straße: 10 lines
 - Pirna Robert-Koch-Straße: 10 lines
 - Sebnitz Brückenschänke: 10 lines
