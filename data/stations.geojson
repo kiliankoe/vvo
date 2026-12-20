@@ -14618,11 +14618,12 @@
         ],
         "lines": {
           "Straßenbahn": [
+            "3",
             "4",
             "9"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -14837,11 +14838,12 @@
         ],
         "lines": {
           "Straßenbahn": [
+            "3",
             "4",
             "9"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -15215,12 +15217,13 @@
         "lines": {
           "Straßenbahn": [
             "13",
+            "3",
             "4",
             "7",
             "9"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -18134,12 +18137,13 @@
         "lines": {
           "Straßenbahn": [
             "13",
+            "3",
             "4",
             "7",
             "9"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
@@ -26660,6 +26664,7 @@
         "lines": {
           "Straßenbahn": [
             "13",
+            "3",
             "4",
             "7",
             "9"
@@ -26673,7 +26678,7 @@
             "alita 79"
           ]
         },
-        "total_lines": 8
+        "total_lines": 9
       }
     },
     {
@@ -27884,11 +27889,12 @@
         ],
         "lines": {
           "Straßenbahn": [
+            "3",
             "4",
             "9"
           ]
         },
-        "total_lines": 2
+        "total_lines": 3
       }
     },
     {
@@ -29066,12 +29072,13 @@
         "lines": {
           "Straßenbahn": [
             "13",
+            "3",
             "4",
             "7",
             "9"
           ]
         },
-        "total_lines": 4
+        "total_lines": 5
       }
     },
     {
