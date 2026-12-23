@@ -28508,11 +28508,10 @@
       ],
       "lines": {
         "Stadtbus": [
-          "161",
           "162"
         ]
       },
-      "total_lines": 2
+      "total_lines": 1
     },
     {
       "id": "de:14628:1178",
@@ -74152,8 +74151,8 @@
       "name": "Markt",
       "city": "Sebnitz",
       "name_with_city": "Sebnitz Markt",
-      "longitude": 14.271158,
-      "latitude": 50.972547,
+      "longitude": 14.271463,
+      "latitude": 50.972507,
       "operators": [
         "RVSOE"
       ],
@@ -79820,11 +79819,10 @@
       ],
       "lines": {
         "Regionalbus": [
-          "411",
-          "Sv250"
+          "411"
         ]
       },
-      "total_lines": 2
+      "total_lines": 1
     },
     {
       "id": "de:14627:4151",

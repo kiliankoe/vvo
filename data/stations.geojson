@@ -38991,11 +38991,10 @@
         ],
         "lines": {
           "Stadtbus": [
-            "161",
             "162"
           ]
         },
-        "total_lines": 2
+        "total_lines": 1
       }
     },
     {
@@ -101923,8 +101922,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.271158,
-          50.972547
+          14.271463,
+          50.972507
         ]
       },
       "properties": {
@@ -109815,11 +109814,10 @@
         ],
         "lines": {
           "Regionalbus": [
-            "411",
-            "Sv250"
+            "411"
           ]
         },
-        "total_lines": 2
+        "total_lines": 1
       }
     },
     {
