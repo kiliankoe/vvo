@@ -21,51 +21,49 @@ agency,line,type,mon,tue,wed,thu,fri,sat,sun,first_departure,last_departure,stop
 Ceske Drahy,Bsv,Bus,8,0,0,0,0,0,0,10:32:00,16:44:00,6
 Cottbusverkehr,800,Bus,35,35,35,35,35,13,13,04:36:00,20:47:00,33
 Cottbusverkehr,886,Bus,28,28,28,28,28,6,6,05:35:00,17:48:00,38
-DB Fernverkehr AG,EBU,Bus,18,0,0,0,0,0,0,08:50:00,17:55:00,3
-Flixbus,020,Bus,2,2,2,2,2,2,2,08:30:00,08:30:00,11
+DB Fernverkehr AG,EBU,Bus,9,0,0,0,0,0,0,08:50:00,16:50:00,3
+Flixbus,020,Bus,2,1,0,1,2,2,2,07:10:00,08:30:00,12
 Flixbus,023,Bus,2,2,2,2,2,2,2,08:10:00,08:15:00,14
-Flixbus,060,Bus,10,10,10,10,10,10,10,04:35:00,13:00:00,16
-Flixbus,070,Bus,9,7,6,7,8,9,8,07:30:00,18:45:00,6
-Flixbus,082,Bus,2,2,2,2,2,2,2,06:55:00,14:00:00,7
-Flixbus,167,Bus,2,4,4,4,4,4,4,11:00:00,11:00:00,9
-Flixbus,170,Bus,2,2,2,2,2,2,2,08:00:00,09:30:00,13
+Flixbus,060,Bus,12,11,10,11,12,12,12,04:25:00,15:00:00,17
+Flixbus,070,Bus,9,7,6,9,10,9,8,07:30:00,18:45:00,7
+Flixbus,082,Bus,2,2,2,2,2,2,2,08:15:00,15:30:00,6
+Flixbus,167,Bus,2,1,0,1,2,2,2,07:05:00,11:00:00,9
+Flixbus,170,Bus,2,1,0,1,2,2,2,08:00:00,09:30:00,13
 Flixbus,170A,Bus,0,1,2,1,0,0,0,08:00:00,09:30:00,13
-Flixbus,220,Bus,2,2,2,2,2,2,2,06:25:00,06:40:00,8
-Flixbus,239,Bus,2,2,2,2,2,2,2,05:30:00,16:00:00,10
+Flixbus,220,Bus,2,1,0,1,2,2,2,06:25:00,06:40:00,8
+Flixbus,239,Bus,2,0,0,0,2,2,2,05:30:00,16:00:00,10
 Flixbus,260,Bus,2,2,2,2,2,2,2,09:20:00,09:25:00,9
-Flixbus,260B,Bus,0,1,1,0,1,2,1,09:35:00,09:45:00,9
-Flixbus,264,Bus,2,2,2,2,2,2,2,08:40:00,09:30:00,10
-Flixbus,270,Bus,2,2,2,2,4,2,2,07:50:00,17:40:00,9
-Flixbus,321,Bus,2,2,2,2,2,2,2,10:40:00,10:40:00,10
-Flixbus,321A,Bus,0,2,1,0,0,0,0,10:30:00,10:40:00,10
-Flixbus,460,Bus,2,2,2,2,2,2,2,07:00:00,08:35:00,10
-Flixbus,860,Bus,2,2,2,2,2,2,2,05:30:00,08:15:00,14
+Flixbus,264,Bus,2,1,0,1,2,2,2,08:40:00,09:30:00,10
+Flixbus,270,Bus,0,2,2,2,4,2,2,07:50:00,16:05:00,9
+Flixbus,321,Bus,2,0,1,2,2,2,2,10:30:00,10:40:00,10
+Flixbus,321A,Bus,0,2,2,0,0,0,0,10:30:00,10:40:00,10
+Flixbus,860,Bus,2,1,0,1,2,2,2,05:30:00,08:15:00,14
 Flixbus,910,Bus,2,2,2,2,2,2,2,09:45:00,10:00:00,14
-Flixbus,1304,Bus,1,2,2,2,2,2,2,21:30:00,21:30:00,14
-Flixbus,1304A,Bus,1,2,2,1,2,2,2,08:45:00,08:45:00,11
+Flixbus,1304,Bus,1,0,1,2,2,2,2,11:35:00,21:30:00,15
+Flixbus,1304A,Bus,1,0,0,1,2,2,2,04:25:00,08:50:00,12
 Flixbus,N20,Bus,2,2,2,2,2,2,2,09:00:00,20:45:00,17
-Flixbus,N23,Bus,1,2,2,2,2,2,2,22:10:00,22:10:00,10
-Flixbus,N42,Bus,2,2,2,2,2,2,2,18:20:00,21:40:00,12
-Flixbus,N60,Bus,5,5,5,5,5,5,5,21:30:00,23:59:00,15
-Flixbus,N67,Bus,3,4,4,2,4,4,4,18:00:00,21:45:00,8
+Flixbus,N23,Bus,1,0,1,2,2,2,2,20:00:00,22:10:00,10
+Flixbus,N42,Bus,2,1,0,1,2,2,2,18:20:00,21:40:00,12
+Flixbus,N60,Bus,6,5,4,5,6,6,6,14:55:00,23:59:00,15
+Flixbus,N67,Bus,2,2,2,2,2,2,2,18:00:00,21:45:00,8
 Flixbus,N69,Bus,2,2,2,2,2,2,2,17:15:00,22:00:00,19
-Flixbus,N70,Bus,2,2,2,1,2,2,2,21:30:00,23:00:00,7
-Flixbus,N160,Bus,2,2,2,3,2,2,2,07:45:00,21:20:00,19
-Flixbus,N260,Bus,6,6,6,6,6,6,6,19:00:00,23:30:00,10
-Flixbus,N360,Bus,2,2,2,2,2,2,2,16:00:00,16:00:00,11
-Flixbus,N367,Bus,1,2,2,2,2,2,2,10:00:00,21:55:00,15
-Flixbus,N460,Bus,1,1,1,1,1,1,1,14:55:00,14:55:00,10
-Flixbus,N881,Bus,1,0,1,2,2,2,2,19:00:00,19:00:00,14
-Flixbus,N1222,Bus,1,2,2,2,2,2,2,16:45:00,16:45:00,18
+Flixbus,N70,Bus,2,1,2,1,2,2,2,21:30:00,23:00:00,7
+Flixbus,N160,Bus,2,1,2,3,2,2,2,07:45:00,21:20:00,20
+Flixbus,N260,Bus,4,6,6,6,6,6,5,18:30:00,23:30:00,11
+Flixbus,N360,Bus,1,2,2,2,2,2,2,16:00:00,21:30:00,11
+Flixbus,N360A,Bus,1,2,1,0,0,0,0,21:30:00,21:30:00,11
+Flixbus,N367,Bus,1,1,2,2,2,2,2,10:00:00,21:55:00,15
+Flixbus,N881,Bus,1,0,1,2,2,2,2,17:30:00,19:00:00,14
+Flixbus,N1222,Bus,1,0,1,2,2,2,2,16:05:00,16:45:00,19
 Flixbus,N1230,Bus,2,2,2,2,2,2,2,08:50:00,17:20:00,21
-Flixbus,N1304,Bus,2,2,2,2,2,2,2,17:40:00,17:40:00,16
+Flixbus,N1304,Bus,2,2,2,2,2,2,2,17:40:00,18:45:00,17
 Flixbus,N1305,Bus,2,2,2,2,2,2,2,13:20:00,16:50:00,13
 Flixbus,N1306,Bus,2,2,2,2,2,2,2,05:55:00,17:30:00,17
-Flixbus,N1366,Bus,2,2,2,2,2,2,2,11:50:00,19:15:00,16
-Flixbus,N1367,Bus,2,2,2,2,2,2,2,08:20:00,08:20:00,18
+Flixbus,N1366,Bus,1,1,1,2,2,2,2,19:15:00,19:15:00,16
+Flixbus,N1367,Bus,1,2,2,2,2,2,2,08:20:00,18:40:00,18
 Flixbus,N1908,Bus,0,1,1,1,1,1,1,05:10:00,10:00:00,15
 Flixbus,N3205,Bus,2,2,2,2,2,2,2,07:45:00,08:30:00,19
-MittelSachsen,400,Bus,8,8,8,8,8,8,9,06:20:00,21:18:00,47
+MittelSachsen,400,Bus,8,8,8,8,8,8,9,06:20:00,21:28:00,48
 MittelSachsen,454,Bus,5,5,5,5,5,0,0,11:30:00,15:30:00,29
 MittelSachsen,458,Bus,21,21,21,21,21,0,0,05:00:00,18:35:00,51
 MittelSachsen,465,Bus,6,6,6,6,6,6,6,10:25:00,19:25:00,20
@@ -83,6 +81,7 @@ MittelSachsen,725,Bus,19,19,19,19,19,0,0,05:33:00,17:10:00,37
 MittelSachsen,726,Bus,31,31,31,31,31,0,0,05:20:00,18:50:00,49
 MittelSachsen,727,Bus,21,21,21,21,21,0,0,05:55:00,16:49:00,38
 MittelSachsen,728,Bus,23,23,23,23,23,0,0,05:20:00,18:22:00,26
+MittelSachsen,729,Bus,4,4,4,4,4,0,0,06:54:00,14:35:00,19
 MittelSachsen,732,Bus,32,32,32,32,32,4,4,05:23:00,19:10:00,45
 MittelSachsen,733,Bus,30,30,30,30,30,0,0,05:10:00,16:40:00,71
 MittelSachsen,735,Bus,28,28,28,28,28,4,4,05:10:00,18:10:00,42
@@ -94,7 +93,7 @@ MittelSachsen,742,Bus,28,28,28,28,28,0,0,05:40:00,19:05:00,34
 MittelSachsen,745,Bus,10,11,10,11,10,0,0,05:23:00,16:05:00,27
 MittelSachsen,747,Bus,40,40,40,40,40,0,0,05:09:00,18:52:00,43
 MittelSachsen,749,Bus,26,26,26,26,26,0,0,04:49:00,19:10:00,34
-MittelSachsen,750,Bus,47,47,47,47,47,32,32,04:00:00,22:57:00,62
+MittelSachsen,750,Bus,47,47,47,47,47,32,32,04:01:00,23:25:00,62
 MittelSachsen,751,Bus,12,12,12,12,12,0,0,06:27:00,15:44:00,34
 MittelSachsen,755,Bus,20,20,20,20,20,0,0,05:15:00,17:52:00,43
 MittelSachsen,761,Bus,19,19,20,19,19,0,0,06:20:00,16:56:00,37
@@ -103,21 +102,21 @@ MittelSachsen,765,Bus,24,24,24,24,24,0,0,05:30:00,18:45:00,31
 MittelSachsen,768,Bus,29,29,29,29,29,0,0,05:51:00,18:21:00,18
 MittelSachsen,770,Bus,35,35,35,35,35,0,0,04:54:00,19:11:00,32
 MittelSachsen,774,Bus,13,13,13,13,13,0,0,06:28:00,16:05:00,16
-MittelSachsen,775,Bus,36,36,36,36,36,4,4,05:19:00,18:15:00,54
+MittelSachsen,775,Bus,37,37,37,37,37,4,4,05:19:00,18:15:00,54
 MittelSachsen,785,Bus,20,20,20,20,20,0,0,05:05:00,17:20:00,15
 MittelSachsen,786,Bus,30,30,30,30,30,0,0,06:00:00,18:21:00,13
 MittelSachsen,886,Bus,11,11,11,11,11,0,0,06:29:00,18:44:00,26
-MittelSachsen,892,Bus,19,19,19,19,19,0,0,05:13:00,18:12:00,26
+MittelSachsen,892,Bus,19,19,19,19,19,0,0,04:56:00,18:12:00,27
 MittelSachsen,905,Bus,6,6,6,6,6,0,0,06:22:00,15:58:00,17
 MittelSachsen,A,Bus,59,59,59,59,59,8,8,05:00:00,19:20:00,50
 MittelSachsen,B,Bus,87,87,87,87,87,56,54,04:44:00,23:39:00,45
 MittelSachsen,C,Bus,66,66,66,66,66,28,28,04:45:00,23:15:00,47
-MittelSachsen,D,Bus,0,0,0,12,15,16,16,07:42:00,23:06:00,16
+MittelSachsen,D,Bus,0,0,0,0,0,16,16,07:42:00,23:06:00,16
 MittelSachsen,F,Bus,66,66,66,66,66,28,26,04:17:00,21:34:00,31
 MittelSachsen,I,Bus,6,6,6,6,6,6,6,05:05:00,22:24:00,27
 MittelSachsen,II,Bus,22,22,22,22,22,12,12,04:56:00,22:25:00,34
 Nahreisezug,RB71,Bus,1,1,1,1,1,0,0,04:55:00,04:55:00,3
-Nahreisezug,RE7,Bus,0,1,1,1,1,1,2,00:50:00,23:06:00,18
+Nahreisezug,RE7,Bus,0,1,0,1,0,0,0,00:25:00,23:06:00,18
 Nahreisezug,S1,Bus,20,0,0,0,0,0,0,08:51:00,18:19:00,3
 Nahreisezug,U28,Bus,8,0,0,0,0,0,0,10:32:00,16:44:00,5
 Nordsachsen Mobil,805,Bus,5,5,5,5,5,0,0,07:00:00,14:19:00,13
@@ -140,7 +139,7 @@ VMEE,581,Bus,20,20,20,20,20,0,0,05:45:00,17:02:00,39
 VMEE,584,Bus,5,5,5,5,5,0,0,06:33:00,17:07:00,30
 VMEE,585,Bus,35,35,35,35,35,0,0,05:16:00,18:41:00,45
 VMEE,586,Bus,9,9,9,9,9,0,0,06:27:00,15:49:00,37
-VMEE,587,Bus,19,19,19,19,19,0,0,05:30:00,18:04:00,50
+VMEE,587,Bus,19,19,19,19,19,0,0,05:30:00,18:04:00,53
 VMEE,599,Bus,20,20,20,20,20,0,0,04:34:00,19:30:00,36
 Verkehrsverbund Oberelbe,1 (Hoyerswerda),Bus,65,65,65,65,65,19,0,03:56:00,21:31:00,17
 Verkehrsverbund Oberelbe,2 (Hoyerswerda),Bus,62,62,62,62,62,18,0,03:59:00,21:28:00,23
@@ -163,12 +162,12 @@ Verkehrsverbund Oberelbe,72,Bus,65,65,65,65,65,30,30,05:29:00,22:39:00,36
 Verkehrsverbund Oberelbe,73,Bus,64,64,64,64,64,54,0,05:40:00,21:15:00,8
 Verkehrsverbund Oberelbe,74,Bus,80,80,80,80,80,48,36,05:12:00,20:38:00,5
 Verkehrsverbund Oberelbe,77,Bus,162,162,162,162,162,138,136,03:52:00,24:59:00,29
-Verkehrsverbund Oberelbe,78,Bus,82,82,82,85,85,85,82,04:21:00,27:52:00,45
+Verkehrsverbund Oberelbe,78,Bus,82,82,82,82,85,85,82,04:21:00,27:52:00,45
 Verkehrsverbund Oberelbe,79,Bus,85,85,85,85,85,75,51,05:32:00,21:17:00,11
 Verkehrsverbund Oberelbe,80,Bus,118,118,118,118,118,82,84,03:37:00,23:37:00,72
 Verkehrsverbund Oberelbe,81,Bus,69,69,69,69,69,62,62,03:02:00,23:31:00,21
-Verkehrsverbund Oberelbe,83,Bus,70,70,70,70,70,58,58,04:42:00,24:56:00,13
-Verkehrsverbund Oberelbe,84,Bus,45,45,45,50,50,50,50,05:51:00,24:46:00,19
+Verkehrsverbund Oberelbe,83,Bus,70,70,70,70,70,58,58,05:03:00,24:56:00,13
+Verkehrsverbund Oberelbe,84,Bus,45,45,45,45,45,50,50,05:51:00,24:46:00,19
 Verkehrsverbund Oberelbe,85,Bus,101,101,101,101,101,59,57,05:03:00,21:42:00,34
 Verkehrsverbund Oberelbe,86,Bus,118,118,118,118,118,76,73,04:13:00,24:48:00,57
 Verkehrsverbund Oberelbe,87,Bus,93,93,93,93,93,52,52,05:06:00,21:09:00,24
@@ -334,7 +333,7 @@ Verkehrsverbund Oberelbe,475,Bus,58,58,58,58,58,20,20,05:10:00,24:14:00,29
 Verkehrsverbund Oberelbe,476,Bus,34,34,34,34,34,16,16,05:17:00,21:47:00,20
 Verkehrsverbund Oberelbe,477,Bus,74,74,74,74,78,54,50,04:16:00,26:46:00,66
 Verkehrsverbund Oberelbe,478,Bus,33,33,33,33,33,18,18,04:30:00,20:59:00,42
-Verkehrsverbund Oberelbe,500,Bus,43,45,43,43,45,16,14,04:23:00,21:32:00,59
+Verkehrsverbund Oberelbe,500,Bus,36,38,36,36,38,15,14,04:27:00,21:32:00,59
 Verkehrsverbund Oberelbe,501,Bus,0,0,0,2,0,0,0,09:12:00,11:13:00,20
 Verkehrsverbund Oberelbe,512,Bus,14,14,14,14,14,10,10,06:26:00,19:00:00,24
 Verkehrsverbund Oberelbe,520,Bus,50,50,50,50,50,12,8,04:28:00,22:34:00,47
@@ -347,7 +346,7 @@ Verkehrsverbund Oberelbe,533,Bus,35,35,35,35,35,8,0,05:12:00,18:35:00,25
 Verkehrsverbund Oberelbe,534,Bus,41,41,41,41,41,8,8,05:04:00,19:35:00,26
 Verkehrsverbund Oberelbe,535,Bus,41,41,41,41,41,12,8,04:46:00,22:30:00,21
 Verkehrsverbund Oberelbe,536,Bus,32,32,32,32,32,12,8,04:35:00,19:36:00,24
-Verkehrsverbund Oberelbe,739,Bus,12,12,12,12,12,0,0,05:25:00,16:20:00,16
+Verkehrsverbund Oberelbe,739,Bus,14,14,14,14,14,0,0,05:00:00,16:20:00,16
 Verkehrsverbund Oberelbe,746,Bus,15,15,15,15,15,0,0,06:20:00,16:50:00,8
 Verkehrsverbund Oberelbe,751,Bus,20,20,20,20,20,0,0,06:20:00,16:55:00,22
 Verkehrsverbund Oberelbe,753,Bus,24,24,24,24,24,6,0,05:24:00,18:46:00,21
@@ -415,7 +414,7 @@ Verkehrsverbund Oberelbe,Sv191,Bus,1,1,1,1,1,0,0,06:50:00,06:50:00,14
 Verkehrsverbund Oberelbe,Sv210,Bus,4,4,4,4,4,0,0,07:14:00,13:24:00,15
 Verkehrsverbund Oberelbe,Sv230,Bus,3,3,3,3,3,0,0,06:44:00,14:26:00,41
 Verkehrsverbund Oberelbe,Sv232,Bus,1,1,1,1,1,0,0,07:20:00,07:20:00,15
-Verkehrsverbund Oberelbe,Sv234,Bus,1,1,2,2,1,0,0,15:45:00,15:45:00,22
+Verkehrsverbund Oberelbe,Sv234,Bus,1,1,2,2,1,0,0,12:10:00,15:45:00,27
 Verkehrsverbund Oberelbe,Sv250,Bus,4,4,4,4,4,0,0,07:03:00,15:25:00,22
 Verkehrsverbund Oberelbe,Sv252,Bus,1,1,1,1,1,0,0,14:33:00,14:33:00,22
 Verkehrsverbund Oberelbe,Sv254,Bus,2,2,2,2,2,0,0,07:42:00,13:48:00,3
@@ -425,26 +424,25 @@ Verkehrsverbund Oberelbe,Sv280,Bus,1,1,1,1,1,0,0,15:50:00,15:50:00,28
 Verkehrsverbund Oberelbe,Sv290,Bus,2,2,2,2,2,0,0,06:18:00,14:30:00,46
 Verkehrsverbund Oberelbe,Sv310,Bus,1,1,1,1,1,0,0,07:24:00,07:24:00,10
 Verkehrsverbund Oberelbe,Sv313,Bus,4,4,4,4,4,0,0,07:03:00,13:55:00,22
-Verkehrsverbund Oberelbe,alita 8,Bus,11,11,11,28,28,28,22,03:51:00,27:48:00,6
-Verkehrsverbund Oberelbe,alita 63,Bus,10,10,10,22,20,22,12,04:36:00,27:45:00,12
-Verkehrsverbund Oberelbe,alita 65,Bus,27,27,27,30,39,30,30,04:06:00,27:46:00,21
-Verkehrsverbund Oberelbe,alita 66,Bus,40,40,40,80,75,80,75,04:00:00,27:50:00,17
-Verkehrsverbund Oberelbe,alita 68,Bus,13,13,13,26,23,26,23,04:05:00,27:35:00,20
-Verkehrsverbund Oberelbe,alita 70,Bus,7,7,7,15,13,15,9,04:03:00,27:49:00,6
-Verkehrsverbund Oberelbe,alita 72,Bus,11,11,11,12,12,12,12,04:41:00,24:12:00,13
-Verkehrsverbund Oberelbe,alita 73,Bus,0,0,0,0,54,0,54,08:01:00,21:17:00,8
-Verkehrsverbund Oberelbe,alita 74,Bus,17,17,17,18,29,18,29,08:48:00,25:02:00,5
-Verkehrsverbund Oberelbe,alita 76,Bus,51,51,51,54,54,54,54,05:20:00,22:15:00,6
-Verkehrsverbund Oberelbe,alita 77,Bus,6,6,6,12,12,12,6,25:06:00,27:42:00,8
-Verkehrsverbund Oberelbe,alita 79,Bus,25,25,25,43,38,43,38,04:03:00,27:33:00,11
-Verkehrsverbund Oberelbe,alita 81,Bus,8,8,8,13,13,13,8,23:42:00,26:42:00,15
-Verkehrsverbund Oberelbe,alita 83,Bus,0,0,0,7,7,7,7,04:53:00,08:16:00,11
+Verkehrsverbund Oberelbe,alita 8,Bus,11,11,11,11,17,28,22,03:51:00,27:48:00,6
+Verkehrsverbund Oberelbe,alita 63,Bus,10,10,10,10,20,22,12,04:36:00,27:45:00,12
+Verkehrsverbund Oberelbe,alita 65,Bus,27,27,27,27,39,30,30,04:06:00,27:46:00,21
+Verkehrsverbund Oberelbe,alita 66,Bus,40,40,40,40,52,80,75,04:00:00,27:50:00,17
+Verkehrsverbund Oberelbe,alita 68,Bus,13,13,13,13,18,26,23,04:05:00,27:35:00,20
+Verkehrsverbund Oberelbe,alita 70,Bus,7,7,7,7,13,15,9,04:03:00,27:49:00,6
+Verkehrsverbund Oberelbe,alita 72,Bus,11,11,11,11,11,12,12,04:41:00,24:12:00,13
+Verkehrsverbund Oberelbe,alita 73,Bus,0,0,0,0,0,0,54,08:01:00,21:17:00,8
+Verkehrsverbund Oberelbe,alita 74,Bus,17,17,17,17,18,18,29,08:48:00,25:02:00,5
+Verkehrsverbund Oberelbe,alita 76,Bus,51,51,51,51,51,54,54,05:20:00,22:15:00,6
+Verkehrsverbund Oberelbe,alita 77,Bus,6,6,6,6,12,12,6,25:06:00,27:42:00,8
+Verkehrsverbund Oberelbe,alita 79,Bus,25,25,25,25,31,43,38,04:03:00,27:33:00,11
+Verkehrsverbund Oberelbe,alita 81,Bus,8,8,8,8,13,13,8,23:42:00,26:42:00,15
+Verkehrsverbund Oberelbe,alita 83,Bus,0,0,0,0,0,7,7,04:53:00,08:16:00,11
 Verkehrsverbund Oberelbe,alita 88,Bus,7,7,7,7,7,5,5,04:33:00,22:45:00,16
-Verkehrsverbund Oberelbe,alita 89,Bus,22,22,22,30,30,30,30,04:50:00,24:58:00,9
-Verkehrsverbund Oberelbe,alita 92,Bus,27,27,27,48,46,48,39,04:06:00,27:44:00,9
+Verkehrsverbund Oberelbe,alita 89,Bus,22,22,22,22,22,30,30,04:50:00,24:58:00,9
+Verkehrsverbund Oberelbe,alita 92,Bus,27,27,27,27,34,48,39,04:06:00,27:44:00,9
 Verkehrsverbund Oberelbe,alita 95,Bus,17,17,17,17,17,0,0,05:54:00,17:54:00,10
 Verkehrsverbund Oberelbe,alita 97,Bus,19,19,19,19,19,0,0,05:43:00,20:02:00,4
-Verkehrsverbund Oberelbe,F 9,Ferry,0,162,162,0,0,0,0,06:00:00,20:55:00,2
 Verkehrsverbund Oberelbe,F 24,Ferry,78,78,78,78,78,54,54,06:30:00,17:00:00,2
 Verkehrsverbund Oberelbe,F 28,Ferry,78,78,78,78,78,54,54,06:30:00,17:00:00,2
 Verkehrsverbund Oberelbe,1,Tram,210,210,210,210,210,138,120,04:12:00,24:35:00,50
@@ -454,10 +452,10 @@ Verkehrsverbund Oberelbe,4,Tram,231,231,231,231,231,208,158,03:45:00,27:48:00,71
 Verkehrsverbund Oberelbe,6,Tram,222,222,222,222,222,162,148,03:47:00,28:25:00,62
 Verkehrsverbund Oberelbe,7,Tram,235,235,235,235,235,207,156,03:15:00,29:05:00,57
 Verkehrsverbund Oberelbe,8,Tram,215,215,215,215,215,130,113,04:24:00,24:50:00,52
-Verkehrsverbund Oberelbe,9,Tram,230,230,230,282,230,282,218,03:39:00,27:29:00,76
+Verkehrsverbund Oberelbe,9,Tram,230,230,230,230,230,282,218,03:39:00,27:29:00,76
 Verkehrsverbund Oberelbe,10,Tram,205,205,205,205,205,135,122,03:50:00,24:08:00,93
 Verkehrsverbund Oberelbe,11,Tram,232,232,232,232,232,204,150,03:14:00,27:54:00,52
-Verkehrsverbund Oberelbe,12,Tram,223,223,223,236,223,236,212,03:31:00,28:08:00,58
+Verkehrsverbund Oberelbe,12,Tram,223,223,223,223,223,236,212,03:31:00,28:08:00,58
 Verkehrsverbund Oberelbe,13,Tram,231,231,231,231,231,167,150,03:45:00,28:20:00,46
 Verkehrsverbund Oberelbe,98B,Tram,1,1,1,1,1,0,0,08:47:00,08:47:00,23
 Verkehrsverbund Oberelbe,Kirnitzschtalbahn,Tram,16,16,16,16,16,16,16,09:40:00,18:00:00,9
@@ -468,7 +466,7 @@ ZVON Oberlausitz-Niederschlesien,14,Bus,17,17,17,17,17,5,5,05:16:00,20:16:00,30
 ZVON Oberlausitz-Niederschlesien,15,Bus,12,12,12,12,12,0,0,07:30:00,15:41:00,11
 ZVON Oberlausitz-Niederschlesien,16,Bus,18,18,18,18,18,0,0,06:15:00,17:45:00,20
 ZVON Oberlausitz-Niederschlesien,24,Bus,21,21,21,21,21,0,0,05:25:00,18:10:00,29
-ZVON Oberlausitz-Niederschlesien,500,Bus,22,22,22,22,22,8,7,04:27:00,21:32:00,32
+ZVON Oberlausitz-Niederschlesien,500,Bus,29,29,29,29,29,9,7,04:23:00,21:32:00,32
 ZVON Oberlausitz-Niederschlesien,501,Bus,34,34,34,34,34,8,0,05:03:00,20:04:00,27
 ZVON Oberlausitz-Niederschlesien,502,Bus,38,38,38,38,38,12,8,04:58:00,20:23:00,26
 ZVON Oberlausitz-Niederschlesien,503,Bus,35,35,35,35,35,12,8,05:00:00,20:04:00,21
@@ -510,7 +508,7 @@ ZVON Oberlausitz-Niederschlesien,734,Bus,17,17,17,17,17,0,0,05:48:00,16:15:00,26
 ZVON Oberlausitz-Niederschlesien,735,Bus,23,23,23,23,23,8,6,05:19:00,18:27:00,26
 ZVON Oberlausitz-Niederschlesien,736,Bus,27,27,27,27,27,10,10,05:05:00,19:15:00,36
 ZVON Oberlausitz-Niederschlesien,738,Bus,20,20,20,20,20,0,0,05:20:00,17:20:00,41
-ZVON Oberlausitz-Niederschlesien,739,Bus,15,15,15,15,15,0,0,05:00:00,16:50:00,16
+ZVON Oberlausitz-Niederschlesien,739,Bus,13,13,13,13,13,0,0,05:25:00,16:50:00,16
 ZVON Oberlausitz-Niederschlesien,741,Bus,13,13,13,13,13,0,0,06:11:00,15:54:00,21
 ZVON Oberlausitz-Niederschlesien,743,Bus,6,6,6,6,6,0,0,06:30:00,15:20:00,27
 ZVON Oberlausitz-Niederschlesien,744,Bus,10,10,10,10,10,0,0,06:39:00,15:33:00,24
